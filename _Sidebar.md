@@ -2,6 +2,6 @@
   * **[[Home]]**
   * **[[How to install MARLO]]**
   * **[[Pusher]]**
-  * **[[Auto Save]]**
+  * **[[Autosave]]**
   * **[[Milestones]]**
   * **[[Team]]**
