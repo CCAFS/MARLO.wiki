@@ -1,0 +1,7 @@
+* [v4.0.6 - Finalize Impact Pathway and advance on some project Interfaces](../milestone/8)
+* [v4.0.5 - Project Description, Partners and Locations](../milestone/7)
+* [v4.0.4 - Impact Pathway improvements and migration of projects (basic info) from P&R](../milestone/6)
+* [v4.0.3 - Impact Pathway and Auto save](../milestone/5)
+* [v4.0.2 - CRP Admin Module and Impact Pathway](../milestone/4)
+* [v4.0.1 - SRF Structure & CRP Admin module](../milestone/3)
+* [v4.0.0 - Project configuration and initialization](../milestone/2)
