@@ -3,4 +3,4 @@ This functionality MARLO helps to temporarily save the progress the user made â€
 ## Functionality
 
 When the user makes changes to a form with information in a short time (15 seconds)save the form information, the system notify the user that the information is temporarily stored.
-![](https://s3.postimg.org/84ur1tb7n/image.png? width="200")
+![](https://s3.postimg.org/84ur1tb7n/image.png? width="20")
