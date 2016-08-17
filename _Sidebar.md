@@ -1,7 +1,8 @@
 # Table of Contents
   * **[[Home]]**
-  * **[[How to install MARLO]]**
-  * **[[Pusher]]**
-  * **[[Autosave]]**
-  * **[[Milestones]]**
+  * **Getting Started**
+   * **[[Installation]]**
+   * **[[Pusher]]**
+   * **[[Autosave]]**
+   * **[[Milestones]]**
   * **[[Team]]**
