@@ -1,4 +1,4 @@
-[![Milestone](https://img.shields.io/badge/Open-2-blue.svg?style=flat-square)](https://github.com/CCAFS/MARLO/milestones?state=closed)
+[![Milestone](https://img.shields.io/badge/Open-2-blue.svg?style=flat-square)](https://github.com/CCAFS/MARLO/milestones?state=open)
 [![Milestone](https://img.shields.io/badge/Closed-6-green.svg?style=flat-square)](https://github.com/CCAFS/MARLO/milestones?state=closed)
 
 
