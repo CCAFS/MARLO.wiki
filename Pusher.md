@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://pusher.com/assets/docs/hero_howitworks-6f80e13f072c5694092b3d4cfab7fcbc551257ac8da41fbba1fb9f744d1f6f5c.jpg" width="400" height="400" />
+  <img src="https://pusher.com/assets/docs/hero_howitworks-6f80e13f072c5694092b3d4cfab7fcbc551257ac8da41fbba1fb9f744d1f6f5c.jpg" width="500" height="500" />
 </p>
 
 >**Pusher is a simple hosted API for quickly, easily and securely integrating real time bi-directional functionality via WebSockets to web and mobile apps, or any other Internet connected device.**
@@ -23,5 +23,13 @@ Channels are a fundamental concept in Pusher. Each application has a number of c
 * **Presence channels** -  Let you ‘register’ user information on subscription, and let other members of the channel know who’s online
 
 ## Events
->Events are the primary method of packaging messages in the Pusher system. they form the basis of all communication.
+Events are the primary method of packaging messages in the Pusher system. they form the basis of all communication.
 
+***
+
+## Authenticating users
+<p align="center">
+  <img src="https://pusher.com/assets/docs/private_channel_auth_process-7937849b2eb38e34e43823f54e046b5d1bed03a8a1da1e05cd7ffedcdd94795c.png" width="200" height="200" />
+</p>
+
+>Application security is very important so Pusher provides a mechanism for authenticating a user’s access to a channel at the point of subscription.
