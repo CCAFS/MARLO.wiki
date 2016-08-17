@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://pusher.com/assets/docs/hero_howitworks-6f80e13f072c5694092b3d4cfab7fcbc551257ac8da41fbba1fb9f744d1f6f5c.jpg" width="200" />
+  <img src="https://pusher.com/assets/docs/hero_howitworks-6f80e13f072c5694092b3d4cfab7fcbc551257ac8da41fbba1fb9f744d1f6f5c.jpg" width="400" />
 </p>
 
 >**Pusher is a simple hosted API for quickly, easily and securely integrating real time bi-directional functionality via WebSockets to web and mobile apps, or any other Internet connected device.**
