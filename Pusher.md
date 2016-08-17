@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://pusher.com/assets/docs/hero_howitworks-6f80e13f072c5694092b3d4cfab7fcbc551257ac8da41fbba1fb9f744d1f6f5c.jpg" width="400" />
+  <img src="https://pusher.com/assets/docs/hero_howitworks-6f80e13f072c5694092b3d4cfab7fcbc551257ac8da41fbba1fb9f744d1f6f5c.jpg" width="500" />
 </p>
 
 >**Pusher is a simple hosted API for quickly, easily and securely integrating real time bi-directional functionality via WebSockets to web and mobile apps, or any other Internet connected device.**
@@ -29,7 +29,51 @@ Events are the primary method of packaging messages in the Pusher system. they f
 
 ## Authenticating users
 <p align="center">
-  <img src="https://pusher.com/assets/docs/private_channel_auth_process-7937849b2eb38e34e43823f54e046b5d1bed03a8a1da1e05cd7ffedcdd94795c.png" width="200" height="200" />
+  <img src="https://pusher.com/assets/docs/private_channel_auth_process-7937849b2eb38e34e43823f54e046b5d1bed03a8a1da1e05cd7ffedcdd94795c.png" width="700"  />
 </p>
 
 >Application security is very important so Pusher provides a mechanism for authenticating a user’s access to a channel at the point of subscription.
+
+
+***
+
+
+## MARLO Global Channel & Events
+
+* presence-global
+ * Event : client-system-reset
+```css
+{ 
+"message": "This message is to inform you that we are going to restart the server in order to apply some improvements ...", 
+  	"diffTime" : "120" 
+}
+```
+* 
+ * Event : client-simple-notification
+```css
+{ 
+"message": "message here"
+}
+```
+
+* presence-{crp}-{actionName}: _Subscribed in any section_
+
+* presence-program-{crp}-{actionName}-{crpProgramID} : _Subscribed to an Impact pathway section_
+
+* presence-project-{crp}-{actionName}-{projectID} : _Subscribed to a project section_
+
+ * Event: pusher:subscription_succeeded 
+  * _(Array of Members)_
+ * Event: pusher:member_added 
+  * _(Member Object)_
+ * Event: pusher:member_removed 
+  * _(Member Object)_
+ * Event: client-section-saved 
+  * _(Member Object)_
+
+```css
+"member" : { 
+ 	"id": "{sessionID}",  
+    "info": { "name" : "John Doe", "color" : "{sessionColor}" } 
+}
+```
