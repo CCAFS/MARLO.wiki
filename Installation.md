@@ -3,20 +3,20 @@
 ***
 
 > ## Tabla de contenido
-1. **Spring Tool Suite**
-2. **Instalación Maven**
-3. **Convenciones en STS**
+1. **[Spring Tool Suite](#spring-tool-suite)**
+2. **[Instalación Maven](#instalación-maven)**
+3. **[Convenciones en STS](#convenciones-en-sts)**
  1. **[Formatter](#formatter)**
- 2. **Imports**
- 3. **Save Actions**
- 4. **Configuración de Code Template**
- 5. **Otras configuraciones**
-4. **Configuración de MySQL**
-5. **Configuración de GitHub en STS**
-6. **Configuración de Maven en STS**
-7. **Configuración del certificado SSL**
-8. **Configuración del archivo de propiedades**
-> 9. **Configuración de arranque**
+ 2. **[Imports](#imports)**
+ 3. **[Save Actions](#save-actions)**
+ 4. **[Configuración de Code Template](#configuración-de-code-template)**
+ 5. **[Otras configuraciones](#otras-configuraciones)**
+4. **[Configuración de MySQL](#configuración-de-mysql)**
+5. **[Configuración de GitHub en STS](#configuración-de-github-en-sts)**
+6. **[Configuración de Maven en STS](#configuración-de-maven-en-sts)**
+7. **[Configuración del certificado SSL](#configuración-del-certificado-ssl)**
+8. **[Configuración del archivo de propiedades](#configuración-del-archivo-de-propiedades)**
+> 9. **[Configuración de arranque](#configuración-de-arranque)**
 
 ***
 
@@ -119,6 +119,84 @@ Finalmente comprobamos que tenemos instalado **Maven** en nuestro equipo, para e
 Las convenciones en el desarrollo de la aplicación MARLO, las utilizaremos para manejar una codificación estándar en el contenido de nuestro STS, ésta se regirá bajo unos parámetros que se han establecido inicialmente; dichos parámetros nos indican la manera de indentación del código, el nombre que deben de llevar las variables, la forma de los comentarios, entre otros. A continuación mostraremos el procedimiento para la configuración de dichas convenciones.
 
 ## Formatter
+
 ### Editor Java.
 
+El proceso consta de importar ciertos estilos establecidos en el código de la aplicación, para la importación de dichos estilos haremos el siguiente proceso:
 
+Iremos a **Window-Preferences->Java>Code Style->Formatter**
+
+<p align="center">
+  <img src="https://s3.postimg.org/c31lecgs3/image.png" width="800" />
+</p>
+
+Luego importamos el archivo que contiene el estilo de código a utilizar, dando clic en **import** e importando el archivo el archivo **ccafs-java-style-config.xml**.
+
+<p align="center">
+  <img src="https://s4.postimg.org/4i9w6kd4t/image.png" width="800" />
+</p>
+
+Luego nos aparecerá la convención de Java que hemos importado, damos clic en aceptar.
+
+
+
+Para JavaScript realizamos el proceso anterior, pero cambiando la ruta de configuración. **Window-Preferences->JavaScript>Code Style->Formatter** e importando el archivo el archivo **ccafs-javascript-style.xml**.
+
+### Editor Web.
+Para esto ingresamos a la ruta **Window-Preferences->Web>CSS Files**, en ella editamos las siguientes opciones:
+
+En este modificaremos la opción **Encoding** a ISO 10646/Unicode(UTF-8)
+
+<p align="center">
+  <img src="https://s3.postimg.org/8tnachszn/image.png" width="800" />
+</p>
+
+### Editor Web CSS.
+
+Para esto ingresamos a la ruta **Window-Preferences->Web->CSS->Editor**, en ella editamos las siguientes opciones:
+
+- En el bloque **Formating**, en la opción **Line width** digitamos 120; posteriormente seleccionamos los tres checkbox (**Insert line, Insert whitespace y disable**), luego seleccionamos la opción **Indent using spaces** y finalmente en **Indentation size** escogemos 2.
+
+- En el bloque **Capitalization style**, seleccionamos las siguientes opciones. 
+
+Bloque **Identifier**-> Opción **Uppercase**
+Bloque  **Type selections**-> Opción **Lowercase**
+Bloque **Property name**-> Opcion  **Lowercase**
+Bloque  **Property value**-> Opción **Lowercase**
+
+<p align="center">
+  <img src="https://s4.postimg.org/ex04e5dst/image.png" width="800" />
+</p>
+
+
+## Imports
+
+El proceso consta de organizar el orden que tendrán las clases que importemos en nuestro código Java. Para realizarlo seguiremos los siguientes pasos:
+
+Iremos a **Window->Preferences->Java>Code Style->Organize Imports**
+
+Damos en clic en el botón **Import**, luego importamos el archivo adjunto **ccafs-java-style.importorder**.
+
+Posteriormente revisamos las opciones configuradas.
+
+<p align="center">
+  <img src="https://s3.postimg.org/u42q6q32b/image.png" width="800" />
+</p>
+
+## Save Actions
+
+Este proceso nos ayudará a que nuestro código tenga las correcciones automáticas una vez lo guardemos.Iremos a la ruta **Window-Preferences->Java->Editor->SaveActions**, habilitamos **Format source code -> Fomrat all lines**. Luego se habilita **Additional actions**, posteriormente al botón configurar, modificaremos la ruta de cada una de las opciones. Una vez en la ventana emergente **Additional Save Actions**, modificaremos las opciones de cada una de las pestaña de la ventana.
+
+### Save Actions Java
+
+#### Code Organizing
+
+- Seleccionar el checkbox **Correct indentación**.
+- Seleccionar el checkbox **Sort members**.
+- Clic botón **OK**.
+
+<p align="center">
+  <img src="https://s4.postimg.org/hw29oyqwt/image.png" width="800" />
+</p>
+
+#### Code Style
