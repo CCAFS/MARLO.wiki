@@ -35,3 +35,17 @@ http://www.oracle.com/technetwork/es/java/javase/downloads/index.html
 
 Una vez instalado el JDK, se procede a la descarga de la herramienta STS, ingresando a la página web oficial https://spring.io/tools/sts descargaremos el paquete de instalación en una versión actual, dependiendo la arquitectura de nuestra máquina elejimos la arquitectura (32 o 64 bits).
 
+
+<p align="center">
+  <img src="https://s4.postimg.org/paxibuen1/image.png" width="800" />
+</p>
+
+Una vez descargado el archivo de instalación, procedemos a descomprimir el archivo .zip, con las herramientas que dispongamos para ello (Winzip, 7-zip entre otros). Después de descomprimido, lo guardamos en un lugar seguro ya que este contendrá los archivos necesarios para la ejecución de la plataforma. 
+
+Por recomendación y facilidad de ubicación del archivo creamos un acceso directo al escritorio del aplicativo, para ello buscamos la ruta
+\spring-tool-suite-3.8.1.RELEASE-e4.6-win32-x86_64\sts-bundle\sts-3.8.1.RELEASE 
+y creamos un acceso directo al escritorio del archivo STS.exe.
+<p align="center">
+  <img src="https://s4.postimg.org/g1exmv1ql/image.png" width="400" />
+</p>
+
