@@ -6,7 +6,7 @@
 1. **Spring Tool Suite**
 2. **Instalación Maven**
 3. **Convenciones en STS**
- 1. **Formatter**
+ 1. **[Formatter](#formatter)**
  2. **Imports**
  3. **Save Actions**
  4. **Configuración de Code Template**
@@ -20,7 +20,7 @@
 
 ***
 
-[Spring Tool Suite](#Spring Tool Suite)
+
 En el siguiente manual encontraremos el uso de las herramientas básicas utilizadas hasta ahora para el desarrollo de la aplicación MARLO. Las herramientas que configuraremos  son:
 
 - Spring Tool Suite.
