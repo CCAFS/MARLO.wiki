@@ -316,25 +316,27 @@ Para configurar el GitHub, primero debemos de tener instalado la herramienta en 
 
 Después desde el **STS**, le damos clic en **File->Import->Git->Project From Git**.
 <p align="center">
-  <img src="https://s3.postimg.org/pvuq5e3nn/image.png" width="800" />
+  <img src="https://s3.postimg.org/pvuq5e3nn/image.png" width="400" />
 </p>
 
 Luego seleccionamos **Clone URI** 
 <p align="center">
-  <img src="https://s4.postimg.org/geszz3yyl/image.png" width="800" />
+  <img src="https://s4.postimg.org/geszz3yyl/image.png" width="400" />
 </p>
 
 En el campo **URI** ingresamos la ruta del proyecto en github https://github.com/CCAFS/MARLO.git
 <p align="center">
-  <img src="https://s4.postimg.org/ukg9mmpul/image.png" width="800" />
+  <img src="https://s4.postimg.org/ukg9mmpul/image.png" width="400" />
 </p>
 
 Luego agregamos todos los Branch y damos clic en **Next**.
 <p align="center">
-  <img src="https://s4.postimg.org/denc7paz1/image.png" width="800" />
+  <img src="https://s4.postimg.org/denc7paz1/image.png" width="400" />
 </p>
 
 Posteriormente configuramos el **Wokspace** (Ruta donde tengamos instalado nuestro proyecto).
 <p align="center">
-  <img src="https://s4.postimg.org/lwblrqqh9/image.png" width="800" />
+  <img src="https://s4.postimg.org/lwblrqqh9/image.png" width="400" />
 </p>
+
+Luego seleccionamos Import as general project y Working Directory.
