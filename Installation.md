@@ -86,14 +86,12 @@ Para configuración del proyecto se modifican las variables de usuario.
 
 Para la configuración realizaremos los siguientes pasos:
 
-1. Corroboramos que la variable JAVA_HOME esté funcionando correctamente, para ello revisamos en las variables de usuario si está creada y con la ruta correcta de JDK. Si esta no estuviera creada, procedemos a configurarla.
-
+1. Corroboramos que la variable **JAVA_HOME** esté funcionando correctamente, para ello revisamos en las variables de usuario si está creada y con la ruta correcta de **JDK**. Si esta no estuviera creada, procedemos a configurarla.
 <p align="center">
   <img src="https://s4.postimg.org/l2we1e0z1/image.png" width="800" />
 </p>
 
 2. Posteriormente, crearemos la variable de usuario **M2_HOME**,  dando clic en **NEW**, dónde nos despliega las opciones para ingresar los datos. En el campo **Variable name**, ingresamos **M2_HOME** y en el campo **Variable value** la ruta de instalación de nuestro **Maven**
-
 <p align="center">
   <img src="https://s4.postimg.org/th4aulyl9/image.png" width="800" />
 </p>
@@ -103,7 +101,7 @@ Para la configuración realizaremos los siguientes pasos:
   <img src="https://s3.postimg.org/tynmxo62r/image.png" width="800" />
 </p>
 
-4. Agregamos la variable **PATH**y agregamos la misma variable que M2.
+4. Agregamos la variable **PATH** y agregamos la misma variable que **M2**.
 <p align="center">
   <img src="https://s4.postimg.org/umh8qzax9/image.png" width="800" />
 </p>
@@ -200,3 +198,20 @@ Este proceso nos ayudará a que nuestro código tenga las correcciones automáti
 </p>
 
 #### Code Style
+
+- En el bloque **Control statements** seleccionamos el checkbox ”**Use blocks in if/while/for/do statements**“- Opción **Always**.
+
+- En el bloque **expressions** deshabilitamos el check ‘**Use parentheses in expressions**’ y el check ‘**Convert for loops to enhanced**’.
+
+-En los bloques ’**Variable declarations**’ y ‘**Functional interfaces**’ dejamos las opciones que trae por defecto.
+
+<p align="center">
+  <img src="https://s3.postimg.org/khbvdyx1f/image.png" width="800" />
+</p>
+
+#### Member Accesses
+
+-En el bloque ‘**Non static accesses**’, seleccionamos la opción ‘**Use this qualifier for method accceses**’ opción ‘**Always**’.
+
+https://s4.postimg.org/5pxgspm8d/image.png
+
