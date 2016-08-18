@@ -88,28 +88,28 @@ Para la configuración realizaremos los siguientes pasos:
 
 1. Corroboramos que la variable **JAVA_HOME** esté funcionando correctamente, para ello revisamos en las variables de usuario si está creada y con la ruta correcta de **JDK**. Si esta no estuviera creada, procedemos a configurarla.
 <p align="center">
-  <img src="https://s4.postimg.org/l2we1e0z1/image.png" width="800" />
+  <img src="https://s4.postimg.org/l2we1e0z1/image.png" width="400" />
 </p>
 
 2. Posteriormente, crearemos la variable de usuario **M2_HOME**,  dando clic en **NEW**, dónde nos despliega las opciones para ingresar los datos. En el campo **Variable name**, ingresamos **M2_HOME** y en el campo **Variable value** la ruta de instalación de nuestro **Maven**
 <p align="center">
-  <img src="https://s4.postimg.org/th4aulyl9/image.png" width="800" />
+  <img src="https://s4.postimg.org/th4aulyl9/image.png" width="400" />
 </p>
 
 3. Para la variable de usuario **M2**, realizamos el procedimiento anterior.
 <p align="center">
-  <img src="https://s3.postimg.org/tynmxo62r/image.png" width="800" />
+  <img src="https://s3.postimg.org/tynmxo62r/image.png" width="400" />
 </p>
 
 4. Agregamos la variable **PATH** y agregamos la misma variable que **M2**.
 <p align="center">
-  <img src="https://s4.postimg.org/umh8qzax9/image.png" width="800" />
+  <img src="https://s4.postimg.org/umh8qzax9/image.png" width="400" />
 </p>
 
 Finalmente comprobamos que tenemos instalado **Maven** en nuestro equipo, para eso abrimos la consola de Windows **cmd** y escribimos el comando **mvn --version**
 
 <p align="center">
-  <img src="https://s3.postimg.org/ufgza3brn/image.png" width="800" />
+  <img src="https://s3.postimg.org/ufgza3brn/image.png" width="400" />
 </p>
 
 # Convenciones en STS.
