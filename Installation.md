@@ -20,6 +20,7 @@
 
 ***
 
+[Spring Tool Suite](#Spring Tool Suite)
 En el siguiente manual encontraremos el uso de las herramientas básicas utilizadas hasta ahora para el desarrollo de la aplicación MARLO. Las herramientas que configuraremos  son:
 
 - Spring Tool Suite.
