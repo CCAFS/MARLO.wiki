@@ -339,4 +339,78 @@ Posteriormente configuramos el **Wokspace** (Ruta donde tengamos instalado nuest
   <img src="https://s4.postimg.org/lwblrqqh9/image.png" width="400" />
 </p>
 
-Luego seleccionamos Import as general project y Working Directory.
+Luego seleccionamos **Import as general project** y **Working Directory**.
+<p align="center">
+  <img src="https://s3.postimg.org/nfn2w9ps3/image.png" width="400" />
+</p>
+
+Finalmente el nombre del Proyecto y damos clic en **Finish**.
+<p align="center">
+  <img src="https://s4.postimg.org/nhubw6hy5/image.png" width="400" />
+</p>
+
+# Configuración de Maven en STS.
+
+Para empezar vamos a la ruta **File->Import -> Maven -> Existing Maven Projects**.
+<p align="center">
+  <img src="https://s4.postimg.org/q0jgsfq5p/image.png" width="400" />
+</p>
+
+Luego le damos clic en **browse** (Root Directory), buscamos nuestro **Workspace**, le agregamos todas las dependencias y damos clic en **Finish**.
+
+<p align="center">
+  <img src="https://s4.postimg.org/r04mfyx5p/image.png" width="400" />
+</p>
+
+Vamos a la ruta **Run -> Run Configurations -> Maven Build** y le damos doble clic. En **Maven Runtime** Damos clic en **Configure**
+<p align="center">
+  <img src="https://s3.postimg.org/7pi0l1j4z/image.png" width="400" />
+</p>
+
+Damos clic en **Add** y agregamos la ruta de la carpeta de instalación de **Maven**, le agregamos un nombre y le damos clic en **Finish**.
+<p align="center">
+  <img src="https://s3.postimg.org/x39qn2rhf/image.png" width="400" />
+</p>
+
+Finalmente nos ubicamos en el workspace en una consola de Windows, y ejecutamos la siguiente instrucción **mvn clean install**.
+<p align="center">
+  <img src="https://s4.postimg.org/kk9sf55t9/image.png" width="400" />
+</p>
+
+# Configuración del certificado SSL.
+A la aplicación se le debe de configurar el certificado, para eso copiaremos en la carpeta **…\Workspace\MARLO\marlo-web** el archivo adjunto **.keystore**.
+<p align="center">
+  <img src="https://s3.postimg.org/wxl5jkftv/image.png" width="400" />
+</p>
+
+# Configuración del archivo de propiedades.
+Nos ubicamos en el **package explorer** de STS, y ubicamos la ruta **\MARLO\configuration\dev**, creamos una copia del archivo marlo.properties.sample, y a este nuevo le cambiamos la extensión a marlo.properties, después de esto procedemos configurarlo con los datos de acceso a la base de datos.
+
+Existen tres directorios con properties independientes creados por maven para cada ambiente: 
+
+- dev (Development)
+- pro (Production)
+- test (Testing)
+<p align="center">
+  <img src="https://s4.postimg.org/64vd5pw7h/image.png" width="400" />
+</p>
+
+# Configuración de arranque.
+
+Nos ubicamos en la ruta **Run->Run configurations**, en la parte izquierda buscamos el **Maven Build**, damos clic derecho y editamos la configuración. 
+<p align="center">
+  <img src="https://s4.postimg.org/uf8nfm2pp/image.png" width="400" />
+</p>
+
+En la pestaña **main**, agregamos un Base directory dando clic en **Browse Workspace** y agregamos **marlo-web**.
+En **Goals** agregamos **tomcat7:run**
+
+<p align="center">
+  <img src="https://s4.postimg.org/uwlzje38d/image.png" width="400" />
+</p>
+Posteriormente ejecutamos el Proyecto y hemos configurado las herramientas para el desarrollo de MARLO.
+
+
+
+
+
