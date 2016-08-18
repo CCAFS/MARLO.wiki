@@ -212,6 +212,65 @@ Este proceso nos ayudará a que nuestro código tenga las correcciones automáti
 #### Member Accesses
 
 -En el bloque ‘**Non static accesses**’, seleccionamos la opción ‘**Use this qualifier for method accceses**’ opción ‘**Always**’.
+<p align="center">
+  <img src="https://s4.postimg.org/5pxgspm8d/image.png" width="800" />
+</p>
 
-https://s4.postimg.org/5pxgspm8d/image.png
+#### Missing Code
+Seleccionamos la opción ‘**Add missing Annotations**’.
+
+<p align="center">
+  <img src="https://s3.postimg.org/l2etxo4xf/image.png" width="800" />
+</p>
+
+#### Unnecessary Code
+En esta parte dejamos las opciones por defectos , revisar que correspondan con la imagen de de abajo.
+<p align="center">
+  <img src="https://s3.postimg.org/m8gmcqoc3/image.png" width="800" />
+</p>
+
+Revisamos que nuestra convención esté correctamente, para eso revisamos las opciones generales de **Save Actions**.
+<p align="center">
+  <img src="https://s4.postimg.org/5vcf91wcd/image.png" width="800" />
+</p>
+
+### Save Actions - Javascript
+Ingresamos a la ruta **Window-Preferences->JavaScript->Editor->SaveActions** Seleccionamos el botón **Configure**, y en la ventana emergente editamos las siguientes opciones:
+
+#### Code Style
+Seleccionamos el check **Use blocks if/while/for/do statements**, opción **Always**.
+<p align="center">
+  <img src="https://s4.postimg.org/yt0qim5wt/image.png" width="800" />
+</p>
+
+#### Unnecessary Code
+Seleccionamos todos los checkbox de esta sección exceptuando **Vars**.  
+<p align="center">
+  <img src="https://s4.postimg.org/4frebnv5p/image.png" width="800" />
+</p>
+
+#### Code Organizing 
+Seleccionamos el check **Remove trailing whitespace** opción **All lines**.
+<p align="center">
+  <img src="https://s4.postimg.org/u0rus0eh9/image.png" width="800" />
+</p>
+
+En esta parte comprobamos si las opciones fueron configuradas correctamente.
+<p align="center">
+  <img src="https://s3.postimg.org/c8zgep4s3/image.png" width="800" />
+</p>
+
+## Configuración de Code Template
+
+Luego configuramos los archivos por defecto de Java, para eso:
+
+Ingresamos a la ruta **Window-Preferences->Java>Code Style->Code Template** y en la ventana vamos a la ruta **Code->New Java Files**, luego damos clic en el botón **Edit**.
+<p align="center">
+  <img src="https://s4.postimg.org/9jo1bvnql/image.png" width="800" />
+</p>
+
+
+
+
+
 
