@@ -269,8 +269,72 @@ Ingresamos a la ruta **Window-Preferences->Java>Code Style->Code Template** y en
   <img src="https://s4.postimg.org/9jo1bvnql/image.png" width="800" />
 </p>
 
+Ingresamos la siguiente estructura de cabecera para nuestras clases en Java y damos clic en aceptar.
+<p align="center">
+  <img src="https://s4.postimg.org/54toh9kv1/image.png" width="800" />
+</p>
 
+License Text:
+```
+/*****************************************************************
+ * This file is part of Managing Agricultural Research for Learning & 
+ * Outcomes Platform (MARLO).
+ * MARLO is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * at your option) any later version.
+ * MARLO is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ * You should have received a copy of the GNU General Public License
+ * along with MARLO. If not, see <http://www.gnu.org/licenses/>.
+ *****************************************************************/
+```
 
+## Otras configuraciones.
+- Iremos a la ruta **Window-Preferences->General>Editors->Text Editors**, donde modificaremos las opciones de **Displayed tab width** en 2,  y la opción **Print margin column** en 120.
+<p align="center">
+  <img src="https://s4.postimg.org/y067im7jh/image.png" width="800" />
+</p>
 
+- Otra configuración a realizar es los Workspace, para eso vamos a la ruta **Window-Preferences->General>Workspace**, donde configuramos en Other la opción UTF-8.
+<p align="center">
+  <img src="https://s4.postimg.org/ghum4npxp/image.png" width="800" />
+</p>
 
+# Configuración de MySQL 
+Debemos tener instalado el motor base de datos de MySQL, después de escoger nuestra herramienta de acceso a los datos, en este caso MySQL Workbech, crearemos la base de datos **ccafs_marlo**; posteriormente importamos el archivo script sql adjunto **marlo db 08-04-2016.sql**. 
 
+Con esto preparamos la base de datos para la operación del sistema.
+<p align="center">
+  <img src="https://s3.postimg.org/z9juego8z/image.png" width="800" />
+</p>
+
+# Configuración de GitHub en STS.
+Para configurar el GitHub, primero debemos de tener instalado la herramienta en nuestro pc, esto lo podemos hacer desde la página oficial https://windows.github.com/.
+
+Después desde el **STS**, le damos clic en **File->Import->Git->Project From Git**.
+<p align="center">
+  <img src="https://s3.postimg.org/pvuq5e3nn/image.png" width="800" />
+</p>
+
+Luego seleccionamos **Clone URI** 
+<p align="center">
+  <img src="https://s4.postimg.org/geszz3yyl/image.png" width="800" />
+</p>
+
+En el campo **URI** ingresamos la ruta del proyecto en github https://github.com/CCAFS/MARLO.git
+<p align="center">
+  <img src="https://s4.postimg.org/ukg9mmpul/image.png" width="800" />
+</p>
+
+Luego agregamos todos los Branch y damos clic en **Next**.
+<p align="center">
+  <img src="https://s4.postimg.org/denc7paz1/image.png" width="800" />
+</p>
+
+Posteriormente configuramos el **Wokspace** (Ruta donde tengamos instalado nuestro proyecto).
+<p align="center">
+  <img src="https://s4.postimg.org/lwblrqqh9/image.png" width="800" />
+</p>
