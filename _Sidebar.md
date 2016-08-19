@@ -4,5 +4,4 @@
    * **[[Installation]]**
    * **[[Pusher]]**
    * **[[Autosave]]**
-   * **[[Milestones]]**
   * **[[Team]]**
