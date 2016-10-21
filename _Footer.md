@@ -5,5 +5,5 @@
 <img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/pim.png" width="130" />
 <img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/wle.png" width="130" />
 <img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/a4nh.png" width="130" />
-<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/livestockfish.png" width="130" />
+<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/livestock.png" width="130" />
 </p>
