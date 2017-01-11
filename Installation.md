@@ -2,18 +2,18 @@
 
 ***
 
-> ## Tabla de contenido
+> ## Table of Contents
 1. **[Spring Tool Suite](#spring-tool-suite)**
-2. **[Instalación Maven](#instalación-maven)**
-3. **[Convenciones en STS](#convenciones-en-sts)**
+2. **[Maven Installation](#instalación-maven)**
+3. **[ STS Conventions](#convenciones-en-sts)**
  1. **[Formatter](#formatter)**
  2. **[Imports](#imports)**
  3. **[Save Actions](#save-actions)**
- 4. **[Configuración de Code Template](#configuración-de-code-template)**
- 5. **[Otras configuraciones](#otras-configuraciones)**
-4. **[Configuración de MySQL](#configuración-de-mysql)**
-5. **[Configuración de GitHub en STS](#configuración-de-github-en-sts)**
-6. **[Configuración de Maven en STS](#configuración-de-maven-en-sts)**
+ 4. **[Code Template configuration](#configuración-de-code-template)**
+ 5. **[Other configurations](#otras-configuraciones)**
+4. **[MySQL Configuration](#configuración-de-mysql)**
+5. **[STS GitHub configuration](#configuración-de-github-en-sts)**
+6. **[Configuring Maven in STS](#configuración-de-maven-en-sts)**
 7. **[Configuración del certificado SSL](#configuración-del-certificado-ssl)**
 8. **[Configuración del archivo de propiedades](#configuración-del-archivo-de-propiedades)**
 > 9. **[Configuración de arranque](#configuración-de-arranque)**
