@@ -1,7 +1,8 @@
 # Table of Contents
   * **[[Home]]**
   * **Getting Started**
-   * **[[Installation]]**
+   * **[[Installación]]**
+* **[[Installation]]**
    * **[[Pusher]]**
    * **[[Autosave]]**
   * **[[Team]]**
