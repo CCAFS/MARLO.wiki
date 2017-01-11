@@ -360,42 +360,46 @@ Delete the project from Eclipse, but not from the disk:
   <img src="https://s28.postimg.org/7xadtxg0t/image.png" width="400" />
 </p>
 
-Para empezar vamos a la ruta **File->Import -> Maven -> Existing Maven Projects**.
+Select the path **File->Import -> Maven -> Existing Maven Projects**.
+
 <p align="center">
   <img src="https://s4.postimg.org/q0jgsfq5p/image.png" width="400" />
 </p>
 
-Luego le damos clic en **browse** (Root Directory), buscamos nuestro **Workspace**, le agregamos todas las dependencias y damos clic en **Finish**.
+Then click on **browse** (Root Directory), select **Workspace**, search for the **MARLO folder** where the project was downloaded and **select all dependencies** and click **Finish**.
 
 <p align="center">
   <img src="https://s4.postimg.org/r04mfyx5p/image.png" width="400" />
 </p>
+Eclipse will start to download all the libraries from the maven repository.
 
-Vamos a la ruta **Run -> Run Configurations -> Maven Build** y le damos doble clic. En **Maven Runtime** Damos clic en **Configure**
+Go to path **Run -> Run Configurations -> Maven Build** and double click.
+In **Maven Runtime** click **Configure**.
+
 <p align="center">
   <img src="https://s3.postimg.org/7pi0l1j4z/image.png" width="400" />
 </p>
 
-Damos clic en **Add** y agregamos la ruta de la carpeta de instalación de **Maven**, le agregamos un nombre y le damos clic en **Finish**.
+Click **Add** and add the path to **Maven** installation folder, add a name and click **Finish**.
 <p align="center">
   <img src="https://s3.postimg.org/x39qn2rhf/image.png" width="400" />
 </p>
 
-Finalmente nos ubicamos en el workspace en una consola de Windows, y ejecutamos la siguiente instrucción **mvn clean install**.
+Finally locate the workspace in Windows console, and execute the following command **mvn clean install**.
 <p align="center">
   <img src="https://s4.postimg.org/kk9sf55t9/image.png" width="400" />
 </p>
 
-# Configuración del certificado SSL.
-A la aplicación se le debe de configurar el certificado, para eso copiaremos en la carpeta **…\Workspace\MARLO\marlo-web** el archivo adjunto **.keystore**.
+# Configuring SSL certificate.
+You must configure the certificate of the application by copying the attached  **.keystore** file into the **…\Workspace\MARLO\marlo-web** folder as shown in the figure below.
 <p align="center">
   <img src="https://s3.postimg.org/wxl5jkftv/image.png" width="400" />
 </p>
 
-# Configuración del archivo de propiedades.
-Nos ubicamos en el **package explorer** de STS, y ubicamos la ruta **\MARLO\configuration\dev**, creamos una copia del archivo marlo.properties.sample, y a este nuevo le cambiamos la extensión a marlo.properties, después de esto procedemos configurarlo con los datos de acceso a la base de datos.
+# Properties file Configuration.
+Locate the marlo.properties.sample file in the **package explorer STS** placed in the path **\ MARLO \ configuration \ dev**, create a copy of the file, and change the extension of the new file to marlo.properties, after proceed to access the data to the database.
 
-Existen tres directorios con properties independientes creados por maven para cada ambiente: 
+There are three separate directories created by maven properties for each environment: 
 
 - dev (Development)
 - pro (Production)
@@ -404,22 +408,29 @@ Existen tres directorios con properties independientes creados por maven para ca
   <img src="https://s4.postimg.org/64vd5pw7h/image.png" width="400" />
 </p>
 
-# Configuración de arranque.
+#  Configuration of tomcat for Pentaho
+Make a copy of the file context.xml.sample located under the folder /marlo-web/tomcat/ and paste it in the same folder with the name “context.xml”. 
 
-Nos ubicamos en la ruta **Run->Run configurations**, en la parte izquierda buscamos el **Maven Build**, damos clic derecho y editamos la configuración. 
+Configure the file with the following database parameters as per the screenshot below:
+- **userdatabase**: Mysql user.
+- **databasePass**: Mysql password.
+- **url**: Hostname, port and database name.
+
+<p align="center">
+  <img src="https://s27.postimg.org/5kn1ccjzn/image.png" width="400" />
+</p>
+
+#  Run configuration.
+
+Locate the path **Run-> Run configurations** on the left side search the **Maven Build**, right click and edit the settings.
 <p align="center">
   <img src="https://s4.postimg.org/uf8nfm2pp/image.png" width="400" />
 </p>
 
-En la pestaña **main**, agregamos un Base directory dando clic en **Browse Workspace** y agregamos **marlo-web**.
-En **Goals** agregamos **tomcat7:run**
+In the main tab, add a base directory by clicking **Browse Workspace** and add **marlo-web**.
+Add Goals: **tomcat7:run**
 
 <p align="center">
   <img src="https://s4.postimg.org/uwlzje38d/image.png" width="400" />
 </p>
-Posteriormente ejecutamos el Proyecto y hemos configurado las herramientas para el desarrollo de MARLO.
-
-
-
-
-
+Then run the project and you have set up the tools for developing MARLO.
