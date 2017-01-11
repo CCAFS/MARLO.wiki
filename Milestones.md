@@ -1,9 +1,12 @@
-[![Milestone](https://img.shields.io/badge/Open-2-blue.svg?style=flat-square)](https://github.com/CCAFS/MARLO/milestones?state=open)
-[![Milestone](https://img.shields.io/badge/Closed-6-green.svg?style=flat-square)](https://github.com/CCAFS/MARLO/milestones?state=closed)
 
-
-
-- [ ] [v4.0.6 - Finalize Impact Pathway and advance on some project Interfaces](../milestone/8)
+- [ ] [v4.1.2 - Reporting Mogs](../milestone/14)
+- [x] [v4.1.1- Reporting mockups](../milestone/15)
+- [x] [v4.1.0 - First version released for CCAFS](../milestone/13)
+- [x] [v4.0.10 - Beta version - Funding Source](../milestone/12)
+- [x] [v4.0.9 - Beta version](../milestone/11)
+- [x] [v4.0.8 - MARLO Planning Alpha version](../milestone/10)
+- [x] [v4.0.7 - Planning prototype](../milestone/9)
+- [x] [v4.0.6 - Finalize Impact Pathway and advance on some project Interfaces](../milestone/8)
 - [x] [v4.0.5 - Project Description, Partners and Locations](../milestone/7)
 - [x] [v4.0.4 - Impact Pathway improvements and migration of projects (basic info) from P&R](../milestone/6)
 - [x] [v4.0.3 - Impact Pathway and Auto save](../milestone/5)
