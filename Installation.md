@@ -220,59 +220,59 @@ This process will help us save automatic code corrections once you save. Go to p
 </p>
 
 #### Missing Code
-Seleccionamos la opción ‘**Add missing Annotations**’.
+Select the **‘Add missing Annotations’** option.
 
 <p align="center">
   <img src="https://s3.postimg.org/l2etxo4xf/image.png" width="800" />
 </p>
 
 #### Unnecessary Code
-En esta parte dejamos las opciones por defectos , revisar que correspondan con la imagen de de abajo.
+In this section leave the default options, check those that corresponds to the image below.
 <p align="center">
   <img src="https://s3.postimg.org/m8gmcqoc3/image.png" width="800" />
 </p>
 
-Revisamos que nuestra convención esté correctamente, para eso revisamos las opciones generales de **Save Actions**.
+Properly review the conventions for the general **Save Actions** options.
 <p align="center">
   <img src="https://s4.postimg.org/5vcf91wcd/image.png" width="800" />
 </p>
 
-### Save Actions - Javascript
-Ingresamos a la ruta **Window-Preferences->JavaScript->Editor->SaveActions** Seleccionamos el botón **Configure**, y en la ventana emergente editamos las siguientes opciones:
+### Javascript Save Actions
+Enter the path **Window-Preferences->JavaScript->Editor->Save Actions** select the **Configure** button, and in the pop-up edit the following options:
 
 #### Code Style
-Seleccionamos el check **Use blocks if/while/for/do statements**, opción **Always**.
+ Select the **Use blocks if/while/for/do statements** option, then select **Always** option.
 <p align="center">
   <img src="https://s4.postimg.org/yt0qim5wt/image.png" width="800" />
 </p>
 
 #### Unnecessary Code
-Seleccionamos todos los checkbox de esta sección exceptuando **Vars**.  
+ Select all checkboxes in this section except **Vars**.    
 <p align="center">
   <img src="https://s4.postimg.org/4frebnv5p/image.png" width="800" />
 </p>
 
 #### Code Organizing 
-Seleccionamos el check **Remove trailing whitespace** opción **All lines**.
+Check the **Remove trailing whitespace** option and then select **All lines** option.
 <p align="center">
   <img src="https://s4.postimg.org/u0rus0eh9/image.png" width="800" />
 </p>
 
-En esta parte comprobamos si las opciones fueron configuradas correctamente.
+In this section check if the options were set correctly.
 <p align="center">
   <img src="https://s3.postimg.org/c8zgep4s3/image.png" width="800" />
 </p>
 
-## Configuración de Code Template
+## Code Template configuration
 
-Luego configuramos los archivos por defecto de Java, para eso:
+Then configure the default Java files:
 
-Ingresamos a la ruta **Window-Preferences->Java>Code Style->Code Template** y en la ventana vamos a la ruta **Code->New Java Files**, luego damos clic en el botón **Edit**.
+Enter the path **Window-Preferences->Java>Code Style->Code Template** and in the window that appears go to the path **Code->New Java Files**, then click on the **Edit** button.
 <p align="center">
   <img src="https://s4.postimg.org/9jo1bvnql/image.png" width="800" />
 </p>
 
-Ingresamos la siguiente estructura de cabecera para nuestras clases en Java y damos clic en aceptar.
+Enter the following header structure for classes in Java and click on OK.
 <p align="center">
   <img src="https://s4.postimg.org/54toh9kv1/image.png" width="800" />
 </p>
@@ -295,64 +295,70 @@ License Text:
  *****************************************************************/
 ```
 
-## Otras configuraciones.
-- Iremos a la ruta **Window-Preferences->General>Editors->Text Editors**, donde modificaremos las opciones de **Displayed tab width** en 2,  y la opción **Print margin column** en 120.
+## Other configurations.
+- Go to path **Window-Preferences->General>Editors->Text Editors**, then change **Displayed tab width** to 2,  and **Print margin column** to 120.
 <p align="center">
   <img src="https://s4.postimg.org/y067im7jh/image.png" width="800" />
 </p>
 
-- Otra configuración a realizar es los Workspace, para eso vamos a la ruta **Window-Preferences->General>Workspace**, donde configuramos en Other la opción UTF-8.
+-Perform another configuration in the Workspace, go to path **Window-Preferences->General>Workspace**, where we set in Other UTF-8 option as shown in the figure below.
 <p align="center">
   <img src="https://s4.postimg.org/ghum4npxp/image.png" width="800" />
 </p>
 
-# Configuración de MySQL 
-Debemos tener instalado el motor base de datos de MySQL, después de escoger nuestra herramienta de acceso a los datos, en este caso MySQL Workbech, crearemos la base de datos **ccafs_marlo**; posteriormente importamos el archivo script sql adjunto **marlo db 08-04-2016.sql**. 
+# MySQL Configuration 
+MySQL database engine must be installed before the tool accesses the data, in this case MySQL Workbech, create **ccafs_marlo** database; then import the attached **marlo db 08-04-2016.sql** file sql script. 
 
-Con esto preparamos la base de datos para la operación del sistema.
+This database is prepared for system operation.
 <p align="center">
   <img src="https://s3.postimg.org/z9juego8z/image.png" width="800" />
 </p>
 
-# Configuración de GitHub en STS.
-Para configurar el GitHub, primero debemos de tener instalado la herramienta en nuestro pc, esto lo podemos hacer desde la página oficial https://windows.github.com/.
+# STS GitHub configuration.
+To configure the GitHub, first have the tool installed on your computer, this can be done from the official website https://windows.github.com/.
 
-Después desde el **STS**, le damos clic en **File->Import->Git->Project From Git**.
+Then from the **STS**, click on **File->Import->Git->Project From Git**.
 <p align="center">
   <img src="https://s3.postimg.org/pvuq5e3nn/image.png" width="400" />
 </p>
 
-Luego seleccionamos **Clone URI** 
+Then select **Clone URI** as shown in the figure below.
 <p align="center">
   <img src="https://s4.postimg.org/geszz3yyl/image.png" width="400" />
 </p>
 
-En el campo **URI** ingresamos la ruta del proyecto en github https://github.com/CCAFS/MARLO.git
+In the **URL** field enter the project path en github https://github.com/CCAFS/MARLO.git
 <p align="center">
   <img src="https://s4.postimg.org/ukg9mmpul/image.png" width="400" />
 </p>
 
-Luego agregamos todos los Branch y damos clic en **Next**.
+Then add all the branches (dev, master and test) and click **Next**.
 <p align="center">
   <img src="https://s4.postimg.org/denc7paz1/image.png" width="400" />
 </p>
 
-Posteriormente configuramos el **Wokspace** (Ruta donde tengamos instalado nuestro proyecto).
+Then configure the **Workspace** (Path where the project is installed).
 <p align="center">
   <img src="https://s4.postimg.org/lwblrqqh9/image.png" width="400" />
 </p>
 
-Luego seleccionamos **Import as general project** y **Working Directory**.
+Then select **Import as general project** and **Working Directory**.
 <p align="center">
   <img src="https://s3.postimg.org/nfn2w9ps3/image.png" width="400" />
 </p>
 
-Finalmente el nombre del Proyecto y damos clic en **Finish**.
+Finally enter the name of the project and click **Finish**.
 <p align="center">
   <img src="https://s4.postimg.org/nhubw6hy5/image.png" width="400" />
 </p>
 
-# Configuración de Maven en STS.
+# Configuring Maven in STS.
+
+Delete the project from Eclipse, but not from the disk:
+
+<p align="center">
+  <img src="https://s28.postimg.org/7xadtxg0t/image.png" width="400" />
+</p>
 
 Para empezar vamos a la ruta **File->Import -> Maven -> Existing Maven Projects**.
 <p align="center">
