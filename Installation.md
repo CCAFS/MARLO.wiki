@@ -4,19 +4,20 @@
 
 > ## Table of Contents
 1. **[Spring Tool Suite](#spring-tool-suite)**
-2. **[Maven Installation](#Maven Installation)**
-3. **[ STS Conventions](#convenciones-en-sts)**
+2. **[Maven Installation](#maven-installation)**
+3. **[ STS Conventions](#sts-conventions)**
  1. **[Formatter](#formatter)**
  2. **[Imports](#imports)**
  3. **[Save Actions](#save-actions)**
- 4. **[Code Template configuration](#configuración-de-code-template)**
- 5. **[Other configurations](#otras-configuraciones)**
-4. **[MySQL Configuration](#configuración-de-mysql)**
-5. **[STS GitHub configuration](#configuración-de-github-en-sts)**
-6. **[Configuring Maven in STS](#configuración-de-maven-en-sts)**
-7. **[Configuring SSL certificate](#configuración-del-certificado-ssl)**
-8. **[Properties file Configuration](#configuración-del-archivo-de-propiedades)**
-> 9. **[Run configuration](#configuración-de-arranque)**
+ 4. **[Code Template configuration](#code-template-configuration)**
+ 5. **[Other configurations](#other-configurations)**
+4. **[MySQL Configuration](#mysql-configuration)**
+5. **[STS GitHub configuration](#sts-github-configuration)**
+6. **[Configuring Maven in STS](#configuring-maven-in-sts)**
+7. **[Configuring SSL certificate](#configuring-ssl-certificate)**
+8. **[Properties file Configuration](#properties-file-configuration)**
+9. **[Configuration of tomcat for Pentaho](#configuration-of-tomcat-for-pentaho)**
+> 10. **[Run configuration](#run-configuration)**
 
 ***
 
