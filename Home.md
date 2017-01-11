@@ -16,6 +16,7 @@ MARLO is a user-friendly, online management platform for CGIAR Research Programs
   * **[[Home]]**
   * **Getting Started**
    * **[[Installation]]**
+   * **[[Installación]]**
    * **[[Pusher]]**
    * **[[Autosave]]**
   * **[[Team]]**
