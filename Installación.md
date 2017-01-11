@@ -16,7 +16,8 @@
 6. **[Configuración de Maven en STS](#configuración-de-maven-en-sts)**
 7. **[Configuración del certificado SSL](#configuración-del-certificado-ssl)**
 8. **[Configuración del archivo de propiedades](#configuración-del-archivo-de-propiedades)**
-> 9. **[Configuración de arranque](#configuración-de-arranque)**
+9. **[Configuración de tomcat para Pentaho](#configuración-de-tomcat-para-pentaho)**
+> 10. **[Configuración de arranque](#configuración-de-arranque)**
 
 ***
 
@@ -351,6 +352,12 @@ Finalmente el nombre del Proyecto y damos clic en **Finish**.
 
 # Configuración de Maven en STS.
 
+Elimine el proyecto de Eclipse, pero no del disco.
+
+<p align="center">
+  <img src="https://s28.postimg.org/7xadtxg0t/image.png" width="400" />
+</p>
+
 Para empezar vamos a la ruta **File->Import -> Maven -> Existing Maven Projects**.
 <p align="center">
   <img src="https://s4.postimg.org/q0jgsfq5p/image.png" width="400" />
@@ -393,6 +400,20 @@ Existen tres directorios con properties independientes creados por maven para ca
 - test (Testing)
 <p align="center">
   <img src="https://s4.postimg.org/64vd5pw7h/image.png" width="400" />
+</p>
+
+# Configuración de tomcat para Pentaho.
+
+Hacer una copia del archivo context.xml.sample ubicado en el directorio /marlo-web/tomcat/
+y nombrarlo a “context.xml”
+
+Configuramos dicho archivo con los parámetros descritos en la siguiente imagen:
+- **userdatabase**: Nombre de usuario de Mysql.
+- **databasePass**: contraseña de Mysql.
+- **url**: Nombre de host, puerto y nombre de la base de datos.
+
+<p align="center">
+  <img src="https://s27.postimg.org/5kn1ccjzn/image.png" width="400" />
 </p>
 
 # Configuración de arranque.
