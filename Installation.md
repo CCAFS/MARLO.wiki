@@ -4,7 +4,7 @@
 
 > ## Table of Contents
 1. **[Spring Tool Suite](#spring-tool-suite)**
-2. **[Maven Installation](#instalación-maven)**
+2. **[Maven Installation](#Maven Installation)**
 3. **[ STS Conventions](#convenciones-en-sts)**
  1. **[Formatter](#formatter)**
  2. **[Imports](#imports)**
@@ -14,153 +14,155 @@
 4. **[MySQL Configuration](#configuración-de-mysql)**
 5. **[STS GitHub configuration](#configuración-de-github-en-sts)**
 6. **[Configuring Maven in STS](#configuración-de-maven-en-sts)**
-7. **[Configuración del certificado SSL](#configuración-del-certificado-ssl)**
-8. **[Configuración del archivo de propiedades](#configuración-del-archivo-de-propiedades)**
-> 9. **[Configuración de arranque](#configuración-de-arranque)**
+7. **[Configuring SSL certificate](#configuración-del-certificado-ssl)**
+8. **[Properties file Configuration](#configuración-del-archivo-de-propiedades)**
+> 9. **[Run configuration](#configuración-de-arranque)**
 
 ***
 
 
-En el siguiente manual encontraremos el uso de las herramientas básicas utilizadas hasta ahora para el desarrollo de la aplicación MARLO. Las herramientas que configuraremos  son:
+In this manual you will find the use of the basic tools used for the development of MARLO application. Tools for setting up your local environment are:
 
 - Spring Tool Suite.
 - Maven.
 - Freemarker.
 
 # Spring Tool Suite
-Spring Tool Suite (**STS**), es un framework de desarrollo de aplicaciones en Eclipse, este provee un ambiente de trabajo basado en el modelo vista-controlador; dicho framework será usado en el desarrollo de la aplicación  MARLO.
+Spring Tool Suite (STS) is an application development framework built from Eclipse, it provides a work environment based on the model view-controller.
 
-Para la instalación de Spring, debemos comprobar inicialmente si tenemos instalada una versión reciente de Java SE Development Kit (**JDK**);  se recomienda 7u o superior; si no se tiene, se deberá descargar la versión más reciente en la página oficial y posteriormente instalarlo siguiendo las instrucciones descritas en el siguiente sitio web.
+To install Eclipse STS, initially check if you have installed a latest version of Java SE Development Kit (JDK); 7u is recommended or higher; if you do not have, you must download the latest version on the official website and then install it using the instructions on the following website.
 
 http://www.oracle.com/technetwork/es/java/javase/downloads/index.html
 
-Una vez instalado el JDK, se procede a la descarga de la herramienta STS, ingresando a la página web oficial https://spring.io/tools/sts descargaremos el paquete de instalación en una versión actual, dependiendo la arquitectura de nuestra máquina elejimos la arquitectura (32 o 64 bits).
+Once the JDK is installed, proceed to download the Spring STS tool, entering to the official website https://spring.io/tools/sts where you will be able to download the current version of the  installation package, depending on the choice of your machine architecture (32 or 64 bit).
 
 
 <p align="center">
   <img src="https://s4.postimg.org/paxibuen1/image.png" width="800" />
 </p>
 
-Una vez descargado el archivo de instalación, procedemos a descomprimir el archivo .zip, con las herramientas que dispongamos para ello (Winzip, 7-zip entre otros). Después de descomprimido, lo guardamos en un lugar seguro ya que este contendrá los archivos necesarios para la ejecución de la plataforma. 
+Once you have downloaded the installation file, proceed to unzip the .zip file, with the unzip tools (Winzip, 7-zip etc.). After you have unzipped, save it in a safe location as this will contain the files necessary for the implementation of the platform.
 
-Por recomendación y facilidad de ubicación del archivo creamos un acceso directo al escritorio del aplicativo, para ello buscamos la ruta
-\spring-tool-suite-3.8.1.RELEASE-e4.6-win32-x86_64\sts-bundle\sts-3.8.1.RELEASE 
-y creamos un acceso directo al escritorio del archivo STS.exe.
+For easy file location, it is recommended to create a shortcut to the desktop application, search this path \spring-tool-suite-3.8.1.RELEASE-e4.6-win32-x86_64\sts-bundle\sts-3.8.1.RELEASE and create a shortcut to the desktop of STS.exe file.
+
 <p align="center">
   <img src="https://s4.postimg.org/g1exmv1ql/image.png" width="800" />
 </p>
 
-Todo lo anterior, para que nos resulte más fácil acceder al programa desde nuestro escritorio, abrimos el archivo STS, lo cual nos desplegará la siguiente interfaz de bienvenida de la aplicación.
+This makes it easier to access the program from your desktop, open the STS file, which will display the following welcome application interface.
 
 <p align="center">
   <img src="https://s4.postimg.org/tp9knpmm5/ccc.png" width="800" />
 </p>
 
-# Instalación Maven.
+# Maven Installation.
 
-Una vez configurado STS, procedemos a configurar Maven, herramienta utilizada para el control de versiones de las librerías y empaquetamiento de la aplicación. Para la instalación seguiremos los siguientes pasos:
+Once you have configured STS, proceed to configure Maven, the tool used for versioning of libraries and application packaging. Install it using the following steps:
 
-- Descargamos el archivo de instalación de la página oficial, https://archive.apache.org/dist/maven/maven-3/ y  escogemos la version 3.3.3.
+- Download the installation file from the official website, https://archive.apache.org/dist/maven/maven-3/ and choose the version 3.3.3.
 
 <p align="center">
   <img src="https://s3.postimg.org/ghdscvzk3/image.png" width="800" />
 </p>
 
-- Descomprimimos el archivo en una carpeta donde se pueda conservar, lo recomendable es guardarla en el sistema de archivos en la ruta **C:\Program Files\Apache Software Foundation\apache-maven-3.3.3**.
+- Unzip the file to a folder where you can save it, it is recommended to save it in the filesystem under path **C: \ Program Files \ Apache Software Foundation \ apache-maven-3.3.3**.
 
-- A continuación realizaremos la configuración de las variables de entorno del sistema, para ello damos clic con el botón derecho a **Mi PC -> Propiedades -> Configuraciones avanzadas -> Variables de entorno**
+- Then configure the system environment variables by right clicking on **My Computer -> Properties -> Advanced Settings -> Environment Variables**
 
 <p align="center">
   <img src="https://s4.postimg.org/sb9se10rh/image.png" width="800" />
 </p>
 
-Una vez ubicados en la ventana anterior, procederemos a configurar las variables **M2_HOME** y **M2**, variables de la herramienta **Maven**. 
+Once on the previous window, set **M2_HOME** and **M2** variables of the **Maven** tool.
 
-En windows existen dos tipos de **variables de entorno**: variables de usuario y variables de sistema.
+In windows there are two types of **environment variables**: user variables and system variables.
 
-**Variables de sistema**: siempre están establecidas cuando un usuario inicia sesión y no pueden ser cambiadas por cualquier usuario.
+**System variables** are always set when a user logs on and can not be changed by any user.
 
-**Variables de usuario**: toman precedencia sobre las variables de sistema, el usuario debe agregarlas, modificarlas o eliminarlas. Tienen una excepción a la regla de precedencia con respecto a la variable **PATH**, esta es necesaria para el correcto funcionamiento de la aplicación, y se construye a partir de la concatenación de la **variable del sistema+variable de usuario**. 
+**User variables**: take precedence on system variables, the user must add, modify or delete them. They have an exceptional rule precedence over the **PATH** variable, this is necessary for the proper functioning of the application, and is constructed from the concatenation of the **system variables + user variables**. 
 
-Para configuración del proyecto se modifican las variables de usuario. 
+**User variables**: variables take precedence over system, the user must add, modify or delete them. They have an exceptional rule of precedence with respect to the **PATH** variable, this is necessary for the proper functioning of the application, and is constructed from the concatenation of the **system variable + user variable**.
 
-Para la configuración realizaremos los siguientes pasos:
+To setup project user variables are changed.
 
-1. Corroboramos que la variable **JAVA_HOME** esté funcionando correctamente, para ello revisamos en las variables de usuario si está creada y con la ruta correcta de **JDK**. Si esta no estuviera creada, procedemos a configurarla.
+To configure them perform the following steps:
+
+1. Confirm that the JAVA_HOME variable is functioning properly by reviewing if user variable is created with the correct path of JDK. If this was not created, proceed to configure it.
 <p align="center">
   <img src="https://s4.postimg.org/l2we1e0z1/image.png" width="400" />
 </p>
 
-2. Posteriormente, crearemos la variable de usuario **M2_HOME**,  dando clic en **NEW**, dónde nos despliega las opciones para ingresar los datos. En el campo **Variable name**, ingresamos **M2_HOME** y en el campo **Variable value** la ruta de instalación de nuestro **Maven**
+2. After, create the user variable **M2_HOME** by clicking on **NEW**, where there options for entering values. In the Variable name field, enter **M2_HOME** and enter your **Maven** installation path in the Variable value field as shown in the figure below.
 <p align="center">
   <img src="https://s4.postimg.org/th4aulyl9/image.png" width="400" />
 </p>
 
-3. Para la variable de usuario **M2**, realizamos el procedimiento anterior.
+3. For the user variable **M2**, perform the above steps.
 <p align="center">
   <img src="https://s3.postimg.org/tynmxo62r/image.png" width="400" />
 </p>
 
-4. Agregamos la variable **PATH** y agregamos la misma variable que **M2**.
+4. Add the **PATH** variable and add the same variable **M2**.
 <p align="center">
   <img src="https://s4.postimg.org/umh8qzax9/image.png" width="400" />
 </p>
 
-Finalmente comprobamos que tenemos instalado **Maven** en nuestro equipo, para eso abrimos la consola de Windows **cmd** y escribimos el comando **mvn --version**
+Finally confirm if **Maven** is installed on your system, open the Windows **cmd** console and type the command **mvn --version** as shown in the figure below.
 
 <p align="center">
   <img src="https://s3.postimg.org/ufgza3brn/image.png" width="400" />
 </p>
 
-# Convenciones en STS.
+# STS Conventions.
 
-Las convenciones en el desarrollo de la aplicación MARLO, las utilizaremos para manejar una codificación estándar en el contenido de nuestro STS, ésta se regirá bajo unos parámetros que se han establecido inicialmente; dichos parámetros nos indican la manera de indentación del código, el nombre que deben de llevar las variables, la forma de los comentarios, entre otros. A continuación mostraremos el procedimiento para la configuración de dichas convenciones.
+Conventions in the development of MARLO application, are used to manage a standard coding of the content of our STS, they will be governed by parameters that have been initially established; these parameters indicate indentation of code, naming of the variables and format of comments, among others. Now let us demonstrate the procedure for setting these conventions.
 
 ## Formatter
 
 ### Editor Java.
 
-El proceso consta de importar ciertos estilos establecidos en el código de la aplicación, para la importación de dichos estilos haremos el siguiente proceso:
+The process consists of importing certain established styles in the application code, to import these styles do the following process:
 
-Iremos a **Window-Preferences->Java>Code Style->Formatter**
+Go to **Window-Preferences->Java>Code Style->Formatter**
 
 <p align="center">
   <img src="https://s3.postimg.org/c31lecgs3/image.png" width="800" />
 </p>
 
-Luego importamos el archivo que contiene el estilo de código a utilizar, dando clic en **import** e importando el archivo el archivo **ccafs-java-style-config.xml**.
+Then import the file containing the code style to use, by clicking on import button and **import** the file **CCAFS-java-style-config.xml file.**
 
 <p align="center">
   <img src="https://s4.postimg.org/4i9w6kd4t/image.png" width="800" />
 </p>
 
-Luego nos aparecerá la convención de Java que hemos importado, damos clic en aceptar.
+Then the Java convention that we have imported appears, click on OK.
 
 
 
-Para JavaScript realizamos el proceso anterior, pero cambiando la ruta de configuración. **Window-Preferences->JavaScript>Code Style->Formatter** e importando el archivo el archivo **ccafs-javascript-style.xml**.
+For JavaScript perform the above process/steps, but change the configuration path. **Window-Preferences->JavaScript>Code Style->Formatter** and import the file the **ccafs-javascript-style.xml.**
 
-### Editor Web.
-Para esto ingresamos a la ruta **Window-Preferences->Web>CSS Files**, en ella editamos las siguientes opciones:
+### Web Editor.
+For this enter the path **Window-Preferences->Web>CSS Files**, where we edit the following options:
 
-En este modificaremos la opción **Encoding** a ISO 10646/Unicode(UTF-8)
+Modify the **Encoding** option ISO 10646/Unicode(UTF-8)
 
 <p align="center">
   <img src="https://s3.postimg.org/8tnachszn/image.png" width="800" />
 </p>
 
-### Editor Web CSS.
+### Web CSS Editor.
 
-Para esto ingresamos a la ruta **Window-Preferences->Web->CSS->Editor**, en ella editamos las siguientes opciones:
+Enter the path **Window-Preferences->Web->CSS->Editor**, and edit the following options:
 
-- En el bloque **Formating**, en la opción **Line width** digitamos 120; posteriormente seleccionamos los tres checkbox (**Insert line, Insert whitespace y disable**), luego seleccionamos la opción **Indent using spaces** y finalmente en **Indentation size** escogemos 2.
+- In the **Formatting** block, set **Line width** option to 120; then select the three checkboxes (**Insert line, Insert whitespace and disable**), then select the **Indent using spaces** option and finally set **Indentation size** to 2.
 
-- En el bloque **Capitalization style**, seleccionamos las siguientes opciones. 
+- In the **style Capitalization** block, select the following options.
 
-Bloque **Identifier**-> Opción **Uppercase**
-Bloque  **Type selections**-> Opción **Lowercase**
-Bloque **Property name**-> Opcion  **Lowercase**
-Bloque  **Property value**-> Opción **Lowercase**
+Block **Identifier-> Uppercase** option
+Block **Type selections-> Lowercase** option
+Block **Property name->  Lowercase** option
+Bock **Property value-> Lowercase** option
+
 
 <p align="center">
   <img src="https://s4.postimg.org/ex04e5dst/image.png" width="800" />
@@ -169,13 +171,13 @@ Bloque  **Property value**-> Opción **Lowercase**
 
 ## Imports
 
-El proceso consta de organizar el orden que tendrán las clases que importemos en nuestro código Java. Para realizarlo seguiremos los siguientes pasos:
+The process consists of organizing the order the imported classes in the Java code. To do this follow these steps:
 
-Iremos a **Window->Preferences->Java>Code Style->Organize Imports**
+Go to **Window->Preferences->Java>Code Style->Organize Imports**
 
-Damos en clic en el botón **Import**, luego importamos el archivo adjunto **ccafs-java-style.importorder**.
+Click on the **Import** button, then import the attachment **CCAFS-java-style.importorder**.
 
-Posteriormente revisamos las opciones configuradas.
+Then review the configured options.
 
 <p align="center">
   <img src="https://s3.postimg.org/u42q6q32b/image.png" width="800" />
@@ -183,15 +185,15 @@ Posteriormente revisamos las opciones configuradas.
 
 ## Save Actions
 
-Este proceso nos ayudará a que nuestro código tenga las correcciones automáticas una vez lo guardemos.Iremos a la ruta **Window-Preferences->Java->Editor->SaveActions**, habilitamos **Format source code -> Fomrat all lines**. Luego se habilita **Additional actions**, posteriormente al botón configurar, modificaremos la ruta de cada una de las opciones. Una vez en la ventana emergente **Additional Save Actions**, modificaremos las opciones de cada una de las pestaña de la ventana.
+This process will help us save automatic code corrections once you save. Go to path **Window-Preferences->Java->Editor->Save Actions**, enable **Format source code -> Format all lines**. Then enable **Additional actions**, then click the configure button, modify the path of each of the options. In the pop-up window **Additional Save Actions**, modify options on each window tab.
 
-### Save Actions Java
+### Java Save Actions
 
 #### Code Organizing
 
-- Seleccionar el checkbox **Correct indentación**.
-- Seleccionar el checkbox **Sort members**.
-- Clic botón **OK**.
+- Select the checkbox **Correct indentation**.
+- Select the **Sort members** checkbox.
+- Then click **OK** button.
 
 <p align="center">
   <img src="https://s4.postimg.org/hw29oyqwt/image.png" width="800" />
@@ -199,11 +201,11 @@ Este proceso nos ayudará a que nuestro código tenga las correcciones automáti
 
 #### Code Style
 
-- En el bloque **Control statements** seleccionamos el checkbox ”**Use blocks in if/while/for/do statements**“- Opción **Always**.
+- In the **Control statements** block select the checkbox **“Use blocks in if/while/for/do statements”-  Always** option.
 
-- En el bloque **expressions** deshabilitamos el check ‘**Use parentheses in expressions**’ y el check ‘**Convert for loops to enhanced**’.
+- In the expressions block uncheck the **“Use parentheses in expressions’** checkbox  and check the **‘Convert for loops to enhanced’**.
 
--En los bloques ’**Variable declarations**’ y ‘**Functional interfaces**’ dejamos las opciones que trae por defecto.
+- In blocks **“Variable declarations”** and **“Functional interfaces”** leave the default options.
 
 <p align="center">
   <img src="https://s3.postimg.org/khbvdyx1f/image.png" width="800" />
@@ -211,7 +213,8 @@ Este proceso nos ayudará a que nuestro código tenga las correcciones automáti
 
 #### Member Accesses
 
--En el bloque ‘**Non static accesses**’, seleccionamos la opción ‘**Use this qualifier for method accceses**’ opción ‘**Always**’.
+-In the **‘Non static accesses’** block, select the **‘Use this qualifier for method accceses’** option and then **‘Always’** option.
+‘**Always**’.
 <p align="center">
   <img src="https://s4.postimg.org/5pxgspm8d/image.png" width="800" />
 </p>
