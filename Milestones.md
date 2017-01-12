@@ -1,5 +1,5 @@
 [![GitHub issues](https://img.shields.io/github/issues/CCAFS/MARLO.svg)](https://github.com/CCAFS/MARLO/issues)
-- [ ] [v4.1.2 - Reporting Mogs](../milestone/14)
+- [x] [v4.1.2 - Reporting Mogs](../milestone/14)
 - [x] [v4.1.1- Reporting mockups](../milestone/15)
 - [x] [v4.1.0 - First version released for CCAFS](../milestone/13)
 - [x] [v4.0.10 - Beta version - Funding Source](../milestone/12)
