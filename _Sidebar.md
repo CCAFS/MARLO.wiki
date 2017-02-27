@@ -2,7 +2,7 @@
   * **[[Home]]**
   * **Getting Started**
    * **[[Installation]]**
-   * **[[Installación]]**
+   * **[[Instalación]]**
    * **[[Pusher]]**
    * **[[Autosave]]**
   * **[[Team]]**
