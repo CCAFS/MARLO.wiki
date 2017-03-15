@@ -1,10 +1,10 @@
 # MARLO TEAM
 
-* **Product Owner**
+**Product Owner**
  * David Abreu
-* **Scrum master**
+**Scrum master**
  * Hector Tobon
-* **Team**
+**Team**
  * Hermes Jimenez
  * Christian Garcia
  * Andres Valencia
