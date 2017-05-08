@@ -1,6 +1,9 @@
 [![GitHub issues](https://img.shields.io/github/issues/CCAFS/MARLO.svg)](https://github.com/CCAFS/MARLO/issues)
 
-- [ ] [v4.1.3 - CCAFS Reporting (PHASE I)](../milestone/16)
+- [ ] [v4.1.5 - Match project locations with funding sources](../milestone/19)
+- [x] [v4.1.4.1 PIM Specificities](../milestone/18)
+- [x] [v4.1.4 - MARLO specificities & improvements](../milestone/17)
+- [x] [v4.1.3 - CCAFS Reporting (PHASE I)](../milestone/16)
 - [x] [v4.1.2 - Reporting Mogs](../milestone/14)
 - [x] [v4.1.1- Reporting mockups](../milestone/15)
 - [x] [v4.1.0 - First version released for CCAFS](../milestone/13)
