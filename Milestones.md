@@ -1,6 +1,7 @@
 [![GitHub issues](https://img.shields.io/github/issues/CCAFS/MARLO.svg)](https://github.com/CCAFS/MARLO/issues)
 
-- [ ] [v4.1.5 - Match project locations with funding sources](../milestone/19)
+- [ ] [v4.1.6 - TBD](../milestone/20)
+- [x] [v4.1.5 - General improvements](../milestone/19)
 - [x] [v4.1.4.1 PIM Specificities](../milestone/18)
 - [x] [v4.1.4 - MARLO specificities & improvements](../milestone/17)
 - [x] [v4.1.3 - CCAFS Reporting (PHASE I)](../milestone/16)
