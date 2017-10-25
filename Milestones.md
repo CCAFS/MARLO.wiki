@@ -1,6 +1,9 @@
 [![GitHub issues](https://img.shields.io/github/issues/CCAFS/MARLO.svg)](https://github.com/CCAFS/MARLO/issues)
 
-- [ ] [v4.1.6 - TBD](../milestone/20)
+- [ ] [v4.1.9](../milestone/23)
+- [x] [v4.1.8](../milestone/22)
+- [x] [v4.1.7 - Annuality for testing](../milestone/21)
+- [x] [v4.1.6 - TBD](../milestone/20)
 - [x] [v4.1.5 - General improvements](../milestone/19)
 - [x] [v4.1.4.1 PIM Specificities](../milestone/18)
 - [x] [v4.1.4 - MARLO specificities & improvements](../milestone/17)
