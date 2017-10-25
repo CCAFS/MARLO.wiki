@@ -1,9 +1,9 @@
 
 ***
 <p align="center">
-<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/ccafs.png" width="130" />
-<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/pim.png" width="130" />
-<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/wle.png" width="130" />
-<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/a4nh.png" width="130" />
-<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/images/global/crps/livestock.png" width="130" />
+<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/global/images/crps/CCAFS.png" width="130" />
+<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/global/images/crps/PIM.png" width="130" />
+<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/global/images/crps/WLE.png" width="130" />
+<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/global/images/crps/A4NH.png" width="130" />
+<img src="https://github.com/CCAFS/MARLO/blob/dev/marlo-web/src/main/webapp/global/images/crps/Livestock.png" width="130" />
 </p>
