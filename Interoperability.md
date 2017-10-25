@@ -1,1 +1,1 @@
- external knowledge repositories
+ External knowledge repositories
