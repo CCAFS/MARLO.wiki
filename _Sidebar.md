@@ -4,5 +4,6 @@
    * **[[Installation]]**
    * **[[Pusher]]**
    * **[[Autosave]]**
+  * **[[Interoperability]]**
   * **[[Team]]**
   * **[[Milestones]]**
