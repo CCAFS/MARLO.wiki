@@ -153,11 +153,11 @@ Modify the **Encoding** option ISO 10646/Unicode(UTF-8)
 
 ### Web CSS Editor.
 
-Enter the path **Window-Preferences->Web->CSS->Editor**, and edit the following options:
+Enter the path **Window-Preferences->Web->CSS Files->Editor**, and edit the following options:
 
 - In the **Formatting** block, set **Line width** option to 120; then select the three checkboxes (**Insert line, Insert whitespace and disable**), then select the **Indent using spaces** option and finally set **Indentation size** to 2.
 
-- In the **style Capitalization** block, select the following options.
+- In the **Capitalization style** block, select the following options.
 
 Block **Identifier-> Uppercase** option
 Block **Type selections-> Lowercase** option
@@ -186,7 +186,7 @@ Then review the configured options.
 
 ## Save Actions
 
-This process will help us save automatic code corrections once you save. Go to path **Window-Preferences->Java->Editor->Save Actions**, enable **Format source code -> Format all lines**. Then enable **Additional actions**, then click the configure button, modify the path of each of the options. In the pop-up window **Additional Save Actions**, modify options on each window tab.
+This process will help us save automatic code corrections once you save. Go to path **Window-Preferences->Java->Editor->Save Actions**, enable **Perform the selected actions on save -> Format source code -> Format all lines**. Then enable **Additional actions**, then click the configure button, modify the path of each of the options. In the pop-up window **Additional Save Actions**, modify options on each window tab.
 
 ### Java Save Actions
 
@@ -204,7 +204,7 @@ This process will help us save automatic code corrections once you save. Go to p
 
 - In the **Control statements** block select the checkbox **“Use blocks in if/while/for/do statements”-  Always** option.
 
-- In the expressions block uncheck the **“Use parentheses in expressions’** checkbox  and check the **‘Convert for loops to enhanced’**.
+- In the expressions block uncheck the **“Use parentheses in expressions’** checkbox  and uncheck the **‘Convert for loops to enhanced’**.
 
 - In blocks **“Variable declarations”** and **“Functional interfaces”** leave the default options.
 
