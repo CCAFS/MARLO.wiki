@@ -130,7 +130,7 @@ Go to **Window-Preferences->Java>Code Style->Formatter**
   <img src="https://s3.postimg.org/c31lecgs3/image.png" width="800" />
 </p>
 
-Then import the file containing the code style to use, by clicking on import button and **import** the file **CCAFS-java-style-config.xml file.**
+Then import the file containing the code style to use, by clicking on import button and **import** the file **CCAFS-java-style-config.xml** from the repository in configuration folder (https://github.com/CCAFS/MARLO/tree/dev/configuration).
 
 <p align="center">
   <img src="https://s4.postimg.org/4i9w6kd4t/image.png" width="800" />
@@ -140,7 +140,7 @@ Then the Java convention that we have imported appears, click on OK.
 
 
 
-For JavaScript perform the above process/steps, but change the configuration path. **Window-Preferences->JavaScript>Code Style->Formatter** and import the file the **ccafs-javascript-style.xml.**
+For JavaScript perform the above process/steps, but change the configuration path. **Window-Preferences->JavaScript>Code Style->Formatter** and import the file **ccafs-javascript-style.xml.** from the repository in configuration folder (https://github.com/CCAFS/MARLO/tree/dev/configuration).
 
 ### Web Editor.
 For this enter the path **Window-Preferences->Web>CSS Files**, where we edit the following options:
