@@ -297,7 +297,7 @@ License Text:
 ```
 
 ## Other configurations.
-- Go to path **Window-Preferences->General>Editors->Text Editors**, then change **Displayed tab width** to 2,  and **Print margin column** to 120.
+- Go to path **Window-Preferences->General>Editors->Text Editors**, check **Show print margin** then change **Displayed tab width** to 2,  and **Print margin column** to 120.
 <p align="center">
   <img src="https://s4.postimg.org/y067im7jh/image.png" width="800" />
 </p>
@@ -386,7 +386,7 @@ Click **Add** and add the path to **Maven** installation folder, add a name and 
   <img src="https://s3.postimg.org/x39qn2rhf/image.png" width="400" />
 </p>
 
-Finally locate the workspace in Windows console, and execute the following command **mvn clean install**.
+Finally locate the workspace in Windows console with **cd 'PATH'**, and execute the following command **mvn clean install**.
 <p align="center">
   <img src="https://s4.postimg.org/kk9sf55t9/image.png" width="400" />
 </p>
