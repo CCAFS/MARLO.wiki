@@ -239,13 +239,13 @@ Properly review the conventions for the general **Save Actions** options.
 </p>
 
 ### Javascript Save Actions
-Enter the path **Window-Preferences->JavaScript->Editor->Save Actions** select the **Configure** button, and in the pop-up edit the following options:
+Enter the path **Window-Preferences->JavaScript->Editor->Save Actions** check **Perform the selected actions on save** and **Additional actions** then select the **Configure** button, and in the pop-up edit the following options:
 
 #### Code Style
  Select the **Use blocks if/while/for/do statements** option, then select **Always** option.
 <p align="center">
   <img src="https://s4.postimg.org/yt0qim5wt/image.png" width="800" />
-</p>
+</p> 
 
 #### Unnecessary Code
  Select all checkboxes in this section except **Vars**.    
