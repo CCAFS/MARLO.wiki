@@ -1,6 +1,6 @@
 [![GitHub issues](https://img.shields.io/github/issues/CCAFS/MARLO.svg)](https://github.com/CCAFS/MARLO/issues)
 
-- [x] [v4.2.5 - POWB Synthesis partially](../milestone/29)
+- [ ] [v4.2.5 - POWB Synthesis partially](../milestone/29)
 - [x] [v4.2.4 - Open MARLO for Project Leaders and new interfaces for POWB Syntehsis](../milestone/28)
 - [x] [v4.2.3 - Open MARLO for Project Leaders (Planning 2018)](../milestone/27)
 - [x] [v4.2.2 - Annualization module](../milestone/26)
