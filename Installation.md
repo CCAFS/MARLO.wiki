@@ -386,9 +386,15 @@ Click **Add** and add the path to **Maven** installation folder, add a name and 
   <img src="https://s3.postimg.org/x39qn2rhf/image.png" width="400" />
 </p>
 
-Finally locate the workspace in Windows console with **cd 'PATH'**, and execute the following command **mvn clean install**.
+Locate the workspace in Windows console with **cd 'PATH'**, and execute the following command **mvn clean install**.
 <p align="center">
   <img src="https://s4.postimg.org/kk9sf55t9/image.png" width="400" />
+</p>
+
+The MapStruct library, which is used to map between DTOs, used by our REST api, and our Hibernate entities generates MapperImpl classes in the target/generated-sources/annotations directory.  For these classes to be picked up easily and added to the classpath, it's recommended to install the maven-apt-1.4.0 plugin.  Simply go to the Eclipse Marketplace and search for the plugin and install it.
+
+<p align="center">
+   <img src="https://s19.postimg.org/hq8m8h9hv/m2e-apt.png" width="400" />
 </p>
 
 # Configuring SSL certificate.
