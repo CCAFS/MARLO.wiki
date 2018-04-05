@@ -17,7 +17,7 @@
 7. **[Configuring SSL certificate](#configuring-ssl-certificate)**
 8. **[Properties file Configuration](#properties-file-configuration)**
 9. **[Configuration of tomcat for Pentaho](#configuration-of-tomcat-for-pentaho)**
-> 10. **[Run configuration](#run-configuration)**
+10. **[Run configuration](#run-configuration)**
 11. **[Debugging MARLO in eclipse](#debugging-marlo-in-eclipse)**
 
 ***
