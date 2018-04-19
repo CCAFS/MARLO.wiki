@@ -394,7 +394,7 @@ Locate the workspace in Windows console with **cd 'PATH'**, and execute the foll
 The MapStruct library, which is used to map between DTOs, used by our REST api, and our Hibernate entities generates MapperImpl classes in the target/generated-sources/annotations directory.  For these classes to be picked up easily and added to the classpath, it's recommended to install the maven-apt-1.4.0 plugin.  Simply go to the Eclipse Marketplace and search for the plugin and install it.
 
 <p align="center">
-   <img src="https://s19.postimg.org/hq8m8h9hv/m2e-apt.png" width="400" />
+   <img src="https://s19.postimg.cc/hq8m8h9hv/m2e-apt.png" width="400" />
 </p>
 
 # Configuring SSL certificate.
