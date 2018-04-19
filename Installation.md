@@ -39,7 +39,7 @@ Once the JDK is installed, proceed to download the Spring STS tool, entering to 
 
 
 <p align="center">
-  <img src="https://s4.postimg.org/paxibuen1/image.png" width="800" />
+  <img src="https://s4.postimg.cc/paxibuen1/image.png" width="800" />
 </p>
 
 Once you have downloaded the installation file, proceed to unzip the .zip file, with the unzip tools (Winzip, 7-zip etc.). After you have unzipped, save it in a safe location as this will contain the files necessary for the implementation of the platform.
@@ -47,13 +47,13 @@ Once you have downloaded the installation file, proceed to unzip the .zip file, 
 For easy file location, it is recommended to create a shortcut to the desktop application, search this path \spring-tool-suite-3.8.1.RELEASE-e4.6-win32-x86_64\sts-bundle\sts-3.8.1.RELEASE and create a shortcut to the desktop of STS.exe file.
 
 <p align="center">
-  <img src="https://s4.postimg.org/g1exmv1ql/image.png" width="800" />
+  <img src="https://s4.postimg.cc/g1exmv1ql/image.png" width="800" />
 </p>
 
 This makes it easier to access the program from your desktop, open the STS file, which will display the following welcome application interface.
 
 <p align="center">
-  <img src="https://s4.postimg.org/tp9knpmm5/ccc.png" width="800" />
+  <img src="https://s4.postimg.cc/tp9knpmm5/ccc.png" width="800" />
 </p>
 
 # Maven Installation.
@@ -63,7 +63,7 @@ Once you have configured STS, proceed to configure Maven, the tool used for vers
 - Download the installation file from the official website, https://archive.apache.org/dist/maven/maven-3/ and choose the version 3.3.3.
 
 <p align="center">
-  <img src="https://s3.postimg.org/ghdscvzk3/image.png" width="800" />
+  <img src="https://s3.postimg.cc/ghdscvzk3/image.png" width="800" />
 </p>
 
 - Unzip the file to a folder where you can save it, it is recommended to save it in the filesystem under path **C: \ Program Files \ Apache Software Foundation \ apache-maven-3.3.3**.
@@ -71,7 +71,7 @@ Once you have configured STS, proceed to configure Maven, the tool used for vers
 - Then configure the system environment variables by right clicking on **My Computer -> Properties -> Advanced Settings -> Environment Variables**
 
 <p align="center">
-  <img src="https://s4.postimg.org/sb9se10rh/image.png" width="800" />
+  <img src="https://s4.postimg.cc/sb9se10rh/image.png" width="800" />
 </p>
 
 Once on the previous window, set **M2_HOME** and **M2** variables of the **Maven** tool.
@@ -90,28 +90,28 @@ To configure them perform the following steps:
 
 1. Confirm that the JAVA_HOME variable is functioning properly by reviewing if user variable is created with the correct path of JDK. If this was not created, proceed to configure it.
 <p align="center">
-  <img src="https://s4.postimg.org/l2we1e0z1/image.png" width="400" />
+  <img src="https://s4.postimg.cc/l2we1e0z1/image.png" width="400" />
 </p>
 
 2. After, create the user variable **M2_HOME** by clicking on **NEW**, where there options for entering values. In the Variable name field, enter **M2_HOME** and enter your **Maven** installation path in the Variable value field as shown in the figure below.
 <p align="center">
-  <img src="https://s4.postimg.org/th4aulyl9/image.png" width="400" />
+  <img src="https://s4.postimg.cc/th4aulyl9/image.png" width="400" />
 </p>
 
 3. For the user variable **M2**, perform the above steps.
 <p align="center">
-  <img src="https://s3.postimg.org/tynmxo62r/image.png" width="400" />
+  <img src="https://s3.postimg.cc/tynmxo62r/image.png" width="400" />
 </p>
 
 4. Add the **PATH** variable and add the same variable **M2**.
 <p align="center">
-  <img src="https://s4.postimg.org/umh8qzax9/image.png" width="400" />
+  <img src="https://s4.postimg.cc/umh8qzax9/image.png" width="400" />
 </p>
 
 Finally confirm if **Maven** is installed on your system, open the Windows **cmd** console and type the command **mvn --version** as shown in the figure below.
 
 <p align="center">
-  <img src="https://s3.postimg.org/ufgza3brn/image.png" width="400" />
+  <img src="https://s3.postimg.cc/ufgza3brn/image.png" width="400" />
 </p>
 
 # STS Conventions.
@@ -127,13 +127,13 @@ The process consists of importing certain established styles in the application 
 Go to **Window-Preferences->Java>Code Style->Formatter**
 
 <p align="center">
-  <img src="https://s3.postimg.org/c31lecgs3/image.png" width="800" />
+  <img src="https://s3.postimg.cc/c31lecgs3/image.png" width="800" />
 </p>
 
 Then import the file containing the code style to use, by clicking on import button and **import** the file **CCAFS-java-style-config.xml** from the repository in configuration folder (https://github.com/CCAFS/MARLO/tree/dev/configuration).
 
 <p align="center">
-  <img src="https://s4.postimg.org/4i9w6kd4t/image.png" width="800" />
+  <img src="https://s4.postimg.cc/4i9w6kd4t/image.png" width="800" />
 </p>
 
 Then the Java convention that we have imported appears, click on OK.
@@ -148,7 +148,7 @@ For this enter the path **Window-Preferences->Web>CSS Files**, where we edit the
 Modify the **Encoding** option ISO 10646/Unicode(UTF-8)
 
 <p align="center">
-  <img src="https://s3.postimg.org/8tnachszn/image.png" width="800" />
+  <img src="https://s3.postimg.cc/8tnachszn/image.png" width="800" />
 </p>
 
 ### Web CSS Editor.
@@ -166,7 +166,7 @@ Bock **Property value-> Lowercase** option
 
 
 <p align="center">
-  <img src="https://s4.postimg.org/ex04e5dst/image.png" width="800" />
+  <img src="https://s4.postimg.cc/ex04e5dst/image.png" width="800" />
 </p>
 
 
@@ -181,7 +181,7 @@ Click on the **Import** button, then import the attachment **CCAFS-java-style.im
 Then review the configured options.
 
 <p align="center">
-  <img src="https://s3.postimg.org/u42q6q32b/image.png" width="800" />
+  <img src="https://s3.postimg.cc/u42q6q32b/image.png" width="800" />
 </p>
 
 ## Save Actions
@@ -197,7 +197,7 @@ This process will help us save automatic code corrections once you save. Go to p
 - Then click **OK** button.
 
 <p align="center">
-  <img src="https://s4.postimg.org/hw29oyqwt/image.png" width="800" />
+  <img src="https://s4.postimg.cc/hw29oyqwt/image.png" width="800" />
 </p>
 
 #### Code Style
@@ -209,7 +209,7 @@ This process will help us save automatic code corrections once you save. Go to p
 - In blocks **“Variable declarations”** and **“Functional interfaces”** leave the default options.
 
 <p align="center">
-  <img src="https://s3.postimg.org/khbvdyx1f/image.png" width="800" />
+  <img src="https://s3.postimg.cc/khbvdyx1f/image.png" width="800" />
 </p>
 
 #### Member Accesses
@@ -217,25 +217,25 @@ This process will help us save automatic code corrections once you save. Go to p
 -In the **‘Non static accesses’** block, select the **‘Use this qualifier for method accceses’** option and then **‘Always’** option.
 ‘**Always**’.
 <p align="center">
-  <img src="https://s4.postimg.org/5pxgspm8d/image.png" width="800" />
+  <img src="https://s4.postimg.cc/5pxgspm8d/image.png" width="800" />
 </p>
 
 #### Missing Code
 Select the **‘Add missing Annotations’** option.
 
 <p align="center">
-  <img src="https://s3.postimg.org/l2etxo4xf/image.png" width="800" />
+  <img src="https://s3.postimg.cc/l2etxo4xf/image.png" width="800" />
 </p>
 
 #### Unnecessary Code
 In this section leave the default options, check those that corresponds to the image below.
 <p align="center">
-  <img src="https://s3.postimg.org/m8gmcqoc3/image.png" width="800" />
+  <img src="https://s3.postimg.cc/m8gmcqoc3/image.png" width="800" />
 </p>
 
 Properly review the conventions for the general **Save Actions** options.
 <p align="center">
-  <img src="https://s4.postimg.org/5vcf91wcd/image.png" width="800" />
+  <img src="https://s4.postimg.cc/5vcf91wcd/image.png" width="800" />
 </p>
 
 ### Javascript Save Actions
@@ -244,24 +244,24 @@ Enter the path **Window-Preferences->JavaScript->Editor->Save Actions** check **
 #### Code Style
  Select the **Use blocks if/while/for/do statements** option, then select **Always** option.
 <p align="center">
-  <img src="https://s4.postimg.org/yt0qim5wt/image.png" width="800" />
+  <img src="https://s4.postimg.cc/yt0qim5wt/image.png" width="800" />
 </p> 
 
 #### Unnecessary Code
  Select all checkboxes in this section except **Vars**.    
 <p align="center">
-  <img src="https://s4.postimg.org/4frebnv5p/image.png" width="800" />
+  <img src="https://s4.postimg.cc/4frebnv5p/image.png" width="800" />
 </p>
 
 #### Code Organizing 
 Check the **Remove trailing whitespace** option and then select **All lines** option.
 <p align="center">
-  <img src="https://s4.postimg.org/u0rus0eh9/image.png" width="800" />
+  <img src="https://s4.postimg.cc/u0rus0eh9/image.png" width="800" />
 </p>
 
 In this section check if the options were set correctly.
 <p align="center">
-  <img src="https://s3.postimg.org/c8zgep4s3/image.png" width="800" />
+  <img src="https://s3.postimg.cc/c8zgep4s3/image.png" width="800" />
 </p>
 
 ## Code Template configuration
@@ -270,12 +270,12 @@ Then configure the default Java files:
 
 Enter the path **Window-Preferences->Java>Code Style->Code Template** and in the window that appears go to the path **Code->New Java Files**, then click on the **Edit** button.
 <p align="center">
-  <img src="https://s4.postimg.org/9jo1bvnql/image.png" width="800" />
+  <img src="https://s4.postimg.cc/9jo1bvnql/image.png" width="800" />
 </p>
 
 Enter the following header structure for classes in Java and click on OK.
 <p align="center">
-  <img src="https://s4.postimg.org/54toh9kv1/image.png" width="800" />
+  <img src="https://s4.postimg.cc/54toh9kv1/image.png" width="800" />
 </p>
 
 License Text:
@@ -299,12 +299,12 @@ License Text:
 ## Other configurations.
 - Go to path **Window-Preferences->General>Editors->Text Editors**, check **Show print margin** then change **Displayed tab width** to 2,  and **Print margin column** to 120.
 <p align="center">
-  <img src="https://s4.postimg.org/y067im7jh/image.png" width="800" />
+  <img src="https://s4.postimg.cc/y067im7jh/image.png" width="800" />
 </p>
 
 -Perform another configuration in the Workspace, go to path **Window-Preferences->General>Workspace**, where we set in Other UTF-8 option as shown in the figure below.
 <p align="center">
-  <img src="https://s4.postimg.org/ghum4npxp/image.png" width="800" />
+  <img src="https://s4.postimg.cc/ghum4npxp/image.png" width="800" />
 </p>
 
 # MySQL Configuration 
@@ -312,7 +312,7 @@ MySQL database engine must be installed before the tool accesses the data, in th
 
 This database is prepared for system operation.
 <p align="center">
-  <img src="https://s3.postimg.org/z9juego8z/image.png" width="800" />
+  <img src="https://s3.postimg.cc/z9juego8z/image.png" width="800" />
 </p>
 
 # STS GitHub configuration.
@@ -320,37 +320,37 @@ To configure the GitHub, first have the tool installed on your computer, this ca
 
 Then from the **STS**, click on **File->Import->Git->Project From Git**.
 <p align="center">
-  <img src="https://s3.postimg.org/pvuq5e3nn/image.png" width="400" />
+  <img src="https://s3.postimg.cc/pvuq5e3nn/image.png" width="400" />
 </p>
 
 Then select **Clone URI** as shown in the figure below.
 <p align="center">
-  <img src="https://s4.postimg.org/geszz3yyl/image.png" width="400" />
+  <img src="https://s4.postimg.cc/geszz3yyl/image.png" width="400" />
 </p>
 
 In the **URL** field enter the project path en github https://github.com/CCAFS/MARLO.git
 <p align="center">
-  <img src="https://s4.postimg.org/ukg9mmpul/image.png" width="400" />
+  <img src="https://s4.postimg.cc/ukg9mmpul/image.png" width="400" />
 </p>
 
 Then add all the branches (dev, master and test) and click **Next**.
 <p align="center">
-  <img src="https://s4.postimg.org/denc7paz1/image.png" width="400" />
+  <img src="https://s4.postimg.cc/denc7paz1/image.png" width="400" />
 </p>
 
 Then configure the **Workspace** (Path where the project is installed).
 <p align="center">
-  <img src="https://s4.postimg.org/lwblrqqh9/image.png" width="400" />
+  <img src="https://s4.postimg.cc/lwblrqqh9/image.png" width="400" />
 </p>
 
 Then select **Import as general project** and **Working Directory**.
 <p align="center">
-  <img src="https://s3.postimg.org/nfn2w9ps3/image.png" width="400" />
+  <img src="https://s3.postimg.cc/nfn2w9ps3/image.png" width="400" />
 </p>
 
 Finally enter the name of the project and click **Finish**.
 <p align="center">
-  <img src="https://s4.postimg.org/nhubw6hy5/image.png" width="400" />
+  <img src="https://s4.postimg.cc/nhubw6hy5/image.png" width="400" />
 </p>
 
 # Configuring Maven in STS.
@@ -358,19 +358,19 @@ Finally enter the name of the project and click **Finish**.
 Delete the project from Eclipse, but not from the disk:
 
 <p align="center">
-  <img src="https://s28.postimg.org/7xadtxg0t/image.png" width="400" />
+  <img src="https://s28.postimg.cc/7xadtxg0t/image.png" width="400" />
 </p>
 
 Select the path **File->Import -> Maven -> Existing Maven Projects**.
 
 <p align="center">
-  <img src="https://s4.postimg.org/q0jgsfq5p/image.png" width="400" />
+  <img src="https://s4.postimg.cc/q0jgsfq5p/image.png" width="400" />
 </p>
 
 Then click on **browse** (Root Directory), select **Workspace**, search for the **MARLO folder** where the project was downloaded and **select all dependencies** and click **Finish**.
 
 <p align="center">
-  <img src="https://s4.postimg.org/r04mfyx5p/image.png" width="400" />
+  <img src="https://s4.postimg.cc/r04mfyx5p/image.png" width="400" />
 </p>
 Eclipse will start to download all the libraries from the maven repository.
 
@@ -378,17 +378,17 @@ Go to path **Run -> Run Configurations -> Maven Build** and double click.
 In **Maven Runtime** click **Configure**.
 
 <p align="center">
-  <img src="https://s3.postimg.org/7pi0l1j4z/image.png" width="400" />
+  <img src="https://s3.postimg.cc/7pi0l1j4z/image.png" width="400" />
 </p>
 
 Click **Add** and add the path to **Maven** installation folder, add a name and click **Finish**.
 <p align="center">
-  <img src="https://s3.postimg.org/x39qn2rhf/image.png" width="400" />
+  <img src="https://s3.postimg.cc/x39qn2rhf/image.png" width="400" />
 </p>
 
 Locate the workspace in Windows console with **cd 'PATH'**, and execute the following command **mvn clean install**.
 <p align="center">
-  <img src="https://s4.postimg.org/kk9sf55t9/image.png" width="400" />
+  <img src="https://s4.postimg.cc/kk9sf55t9/image.png" width="400" />
 </p>
 
 The MapStruct library, which is used to map between DTOs, used by our REST api, and our Hibernate entities generates MapperImpl classes in the target/generated-sources/annotations directory.  For these classes to be picked up easily and added to the classpath, it's recommended to install the maven-apt-1.4.0 plugin.  Simply go to the Eclipse Marketplace and search for the plugin and install it.
@@ -400,7 +400,7 @@ The MapStruct library, which is used to map between DTOs, used by our REST api, 
 # Configuring SSL certificate.
 You must configure the certificate of the application by copying the attached  **.keystore** file into the **…\Workspace\MARLO\marlo-web** folder as shown in the figure below.
 <p align="center">
-  <img src="https://s3.postimg.org/wxl5jkftv/image.png" width="400" />
+  <img src="https://s3.postimg.cc/wxl5jkftv/image.png" width="400" />
 </p>
 
 # Properties file Configuration.
@@ -423,27 +423,20 @@ Configure the file with the following database parameters as per the screenshot 
 - **url**: Hostname, port and database name.
 
 <p align="center">
-  <img src="https://s27.postimg.org/5kn1ccjzn/image.png" width="400" />
+  <img src="https://s27.postimg.cc/5kn1ccjzn/image.png" width="400" />
 </p>
 
 #  Run configuration.
 
 Locate the path **Run-> Run configurations** on the left side search the **Maven Build**, right click and edit the settings.
 <p align="center">
-  <img src="https://s4.postimg.org/uf8nfm2pp/image.png" width="400" />
+  <img src="https://s4.postimg.cc/uf8nfm2pp/image.png" width="400" />
 </p>
 
 In the main tab, add a base directory by clicking **Browse Workspace** and add **marlo-web**.
 Add Goals: **tomcat7:run**
 
 <p align="center">
-  <img src="https://s4.postimg.org/uwlzje38d/image.png" width="400" />
+  <img src="https://s4.postimg.cc/uwlzje38d/image.png" width="400" />
 </p>
 Then run the project and you have set up the tools for developing MARLO.
-
-
-
-
-
-
-
