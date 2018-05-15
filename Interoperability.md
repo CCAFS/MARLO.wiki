@@ -2,10 +2,10 @@
 ***
 > ## Table of Contents
 
-1. **[CIMMYT DATAVERSE](#cimmyt)**
+1. **[CIMMYT DATAVERSE](#cimmyt-dataverse)**
 
 ***
-## CIMMYT
+## CIMMYT DATAVERSE
 - Dataverse:
 
      Example of URL: https://data.cimmyt.org/dataset.xhtml?persistentId=hdl:11529/10548041
