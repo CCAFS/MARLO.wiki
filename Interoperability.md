@@ -6,9 +6,7 @@
 
 ***
 ## CIMMYT DATAVERSE
-- Dataverse:
-
-     Example of URL: https://data.cimmyt.org/dataset.xhtml?persistentId=hdl:11529/10548041
+Example of URL: https://data.cimmyt.org/dataset.xhtml?persistentId=hdl:11529/10548041
 
 | MARLO fields    	| Dataverse 	|
 |-----------------	|-----------	|
