@@ -2,7 +2,7 @@
 ***
 > ## Table of Contents
 
-1. **[CIMMYT DATAVERSE](#CIMMYT)**
+1. **[CIMMYT DATAVERSE](#cimmyt)**
 
 ***
 ## CIMMYT
