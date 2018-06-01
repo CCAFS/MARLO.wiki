@@ -162,7 +162,7 @@ Enter the path **Window-Preferences->Web->CSS Files->Editor**, and edit the foll
 Block **Identifier-> Uppercase** option
 Block **Type selections-> Lowercase** option
 Block **Property name->  Lowercase** option
-Bock **Property value-> Lowercase** option
+Block **Property value-> Lowercase** option
 
 
 <p align="center">
