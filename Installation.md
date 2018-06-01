@@ -42,7 +42,7 @@ Once the JDK is installed, proceed to download the Spring STS tool, entering to 
   <img src="https://s4.postimg.cc/paxibuen1/image.png" width="800" />
 </p>
 
-Once you have downloaded the installation file, proceed to unzip the .zip file, with the unzip tools (Winzip, 7-zip etc.). After you have unzipped, save it in a safe location as this will contain the files necessary for the implementation of the platform.
+Once you have downloaded the installation file, proceed to unzip the .zip file, with the unzip tools (Winrar, Winzip, 7-zip etc.). After you have unzipped, save it in a safe location as this will contain the files necessary for the implementation of the platform.
 
 For easy file location, it is recommended to create a shortcut to the desktop application, search this path \spring-tool-suite-3.8.1.RELEASE-e4.6-win32-x86_64\sts-bundle\sts-3.8.1.RELEASE and create a shortcut to the desktop of STS.exe file.
 
