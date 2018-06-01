@@ -386,7 +386,7 @@ Click **Add** and add the path to **Maven** installation folder, add a name and 
   <img src="https://s3.postimg.cc/x39qn2rhf/image.png" width="400" />
 </p>
 
-Locate the workspace in Windows console with **cd 'PATH'**, and execute the following command **mvn clean install**.
+Locate the project location into workspace and execute the following command **mvn clean install**.
 <p align="center">
   <img src="https://s4.postimg.cc/kk9sf55t9/image.png" width="400" />
 </p>
