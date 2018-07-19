@@ -8,8 +8,8 @@
 
 **Team**
  * Hermes Jimenez
- * Christian Garcia
  * Andres Valencia
- * Carlos Rios
  * Sebastian Amariles
+ * Kenji Tanaka
+ * Manual Almanzar
 
