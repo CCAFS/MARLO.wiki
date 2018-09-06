@@ -35,7 +35,7 @@ To install Eclipse STS, initially check if you have installed a latest version o
 
 http://www.oracle.com/technetwork/es/java/javase/downloads/index.html
 
-Once the JDK is installed, proceed to download the Spring STS tool, entering to the official website https://spring.io/tools/sts where you will be able to download the current version of the  installation package, depending on the choice of your machine architecture (32 or 64 bit).
+Once the JDK is installed, proceed to download the Spring STS tool, entering to the official website https://spring.io/tools/sts where you will be able to download the current version of the  installation package, depending on the choice of your machine architecture (32 or 64 bit). Take in mind that Java and STS tool should have the same architecture(32 or 64 bit)
 
 
 <p align="center">
@@ -60,7 +60,7 @@ This makes it easier to access the program from your desktop, open the STS file,
 
 Once you have configured STS, proceed to configure Maven, the tool used for versioning of libraries and application packaging. Install it using the following steps:
 
-- Download the installation file from the official website, https://archive.apache.org/dist/maven/maven-3/ and choose the version 3.3.3.
+- Download the installation file from the official website, https://archive.apache.org/dist/maven/maven-3/ and choose the version 3.3.3 (apache-maven-3.3.3-bin.zip).
 
 <p align="center">
   <img src="https://s3.postimg.cc/ghdscvzk3/image.png" width="800" />
@@ -399,6 +399,7 @@ The MapStruct library, which is used to map between DTOs, used by our REST api, 
 
 # Configuring SSL certificate.
 You must configure the certificate of the application by copying the attached  **.keystore** file into the **…\Workspace\MARLO\marlo-web** folder as shown in the figure below.
+In the File Explorer, rename the **keystore** file to **.keystore.** and it will remove the ending '.'
 <p align="center">
   <img src="https://s3.postimg.cc/wxl5jkftv/image.png" width="400" />
 </p>
