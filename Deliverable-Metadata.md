@@ -139,3 +139,14 @@ Property | Name | Format | Control List
     "participantType": ""
   }
 ```
+Property | Name | Format | Control List
+--- | ---  | --- | ---
+`eventActivityName`| Event/Activity name | String | No
+`activityType`| Type of Activity | Number | *Pending*
+`academicDegree`| Academic Degree | String| No
+`numberParticipants`| Total number of participants | Number | No
+`numberFemales`| Number of females | Number | No
+`participantType`| Type of Participant(s) | Number | *Pending*
+
+
+
