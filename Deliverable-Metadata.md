@@ -1,45 +1,74 @@
 Deliverable Title _(String)_
->  "title": "",
+```json
+ "title": "",
+```
 
 Deliverable Description _(String)_
->  "description": "",
+```json
+  "description": "",
+```
 
 Deliverable Citation _(String)_
->  "citation": "",
+```json
+  "citation": "",
+```
 
 Date when the deliverable was published _(Date)_
->  "publicationDate": "",
+```json
+  "publicationDate": "",
+```
 
 Language ISO 639-1 Code _(String)_
->  "languages": "",
+```json
+  "languages": "",
+```
 
 Keywords _(Array"String")_
->  "keywords": [
->    ""
->  ],
+```json
+  "keywords": [
+    ""
+  ],
+```
 
 Handle http://hdl.net/ _(String)_
->  "handle": "",
+```json
+  "handle": "",
+```
 
 DOI https://www.doi.org/ _(String)_
->  "doi": "",
+```json
+  "doi": "",
+```
 
 Authors _(Array"Author")_
->  "authors": [
->    {
->      "lastName": "",
->      "firstName": "",
->      "orcidId": ""
->    }
->  ],
+```json
+  "authors": [
+    {
+      "lastName": "",
+      "firstName": "",
+      "orcidId": ""
+    }
+  ],
+```
 
-  "openAccess": true,
+Deliverable OpenAccess _(Boolean)_
+```json
+  "isOpenAccess": true,
+```
+Deliverable Licence _(String)_
   "rights": "",
+
+Publication Metadata
+```json
   "volume": "",
   "issue": "",
   "pages": "",
   "publisher": "",
   "isISI": true,
+```
+
+Geographic 
+```json
   "geographicScope": "",
   "countries": [
     ""
@@ -47,12 +76,17 @@ Authors _(Array"Author")_
   "regions": [
     ""
   ],
+```
+Cross-cutting Markers
+```json
   "crossCuttingIssues": {
     "gender": "",
     "youth": "",
     "capDev": "",
     "climateChange": ""
   },
+```
+```json
   "patentOrPVPInformation": {
     "applicants": "",
     "type": "",
@@ -76,6 +110,8 @@ Authors _(Array"Author")_
     "registrationLink": "",
     "publicCommunication": ""
   },
+```
+```json
   "participantsTraineesInformation": {
     "eventActivityName": "",
     "activityType": "",
@@ -84,3 +120,4 @@ Authors _(Array"Author")_
     "numberFemales": "",
     "participantType": ""
   }
+```
