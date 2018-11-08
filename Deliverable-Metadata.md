@@ -7,6 +7,9 @@
  - Keywords _(Array"String")_
  - Handle http://hdl.net/ _(String)_
  - DOI https://www.doi.org/ _(String)_
+ - Authors _(Array"Author")_
+ - Is OpenAccess _(Boolean)_
+ - Licence _(String)_
 ```json
  "title": "",
  "description": "",
@@ -20,26 +23,15 @@
   ],
  "handle": "",
  "doi": "",
-```
-
-### Authors _(Array"Author")_
-```json
-  "authors": [
+ "authors": [
     {
       "lastName": "",
       "firstName": "",
       "orcidId": ""
     }
   ],
-```
-
-### Deliverable OpenAccess _(Boolean)_
-```json
-  "isOpenAccess": true,
-```
-### Deliverable Licence _(String)_
-```json
-  "rights": "",
+ "isOpenAccess": true,
+ "rights": "",
 ```
 
 ### Publication Metadata
@@ -64,7 +56,7 @@
     ""
   ],
 ```
-### Cross-cutting Markers
+### CGIAR Cross-cutting Markers
 ```json
   "crossCuttingIssues": {
     "gender": "",
