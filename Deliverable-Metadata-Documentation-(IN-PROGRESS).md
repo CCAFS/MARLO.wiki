@@ -54,7 +54,8 @@ Property | Name | Format | Control List
 `volume` | Volume| String | No
 `issue` | Issue| String | No
 `pages` | Pages| String | No
-`publisher` | ISI | Boolean| No
+`publisher` | Journal/ Publisher name | String | No
+`isISI` | If the journal article is an ISI publication | Boolean | No
 
 ## Geographic Scope
 ```json
