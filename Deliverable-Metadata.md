@@ -1,46 +1,28 @@
-Deliverable Title _(String)_
+### Deliverable general information
+ - Title _(String)_
+ - Description _(String)_
+ - Citation _(String)_
+ - Publication Date _(Date)_
+ - Language ISO 639-1 Code _(Array"String")_
+ - Keywords _(Array"String")_
+ - Handle http://hdl.net/ _(String)_
+ - DOI https://www.doi.org/ _(String)_
 ```json
  "title": "",
-```
-
-Deliverable Description _(String)_
-```json
-  "description": "",
-```
-
-Deliverable Citation _(String)_
-```json
-  "citation": "",
-```
-
-Date when the deliverable was published _(Date)_
-```json
-  "publicationDate": "",
-```
-
-Language ISO 639-1 Code _(String)_
-```json
-  "languages": "",
-```
-
-Keywords _(Array"String")_
-```json
-  "keywords": [
+ "description": "",
+ "citation": "",
+ "publicationDate": "",
+ "languages": [ 
+   "" 
+  ],
+ "keywords": [
     ""
   ],
+ "handle": "",
+ "doi": "",
 ```
 
-Handle http://hdl.net/ _(String)_
-```json
-  "handle": "",
-```
-
-DOI https://www.doi.org/ _(String)_
-```json
-  "doi": "",
-```
-
-Authors _(Array"Author")_
+### Authors _(Array"Author")_
 ```json
   "authors": [
     {
@@ -51,14 +33,16 @@ Authors _(Array"Author")_
   ],
 ```
 
-Deliverable OpenAccess _(Boolean)_
+### Deliverable OpenAccess _(Boolean)_
 ```json
   "isOpenAccess": true,
 ```
-Deliverable Licence _(String)_
+### Deliverable Licence _(String)_
+```json
   "rights": "",
+```
 
-Publication Metadata
+### Publication Metadata
 ```json
   "volume": "",
   "issue": "",
@@ -67,7 +51,10 @@ Publication Metadata
   "isISI": true,
 ```
 
-Geographic 
+### Geographic
+ - Scope 
+ - Countries _(Array"String") ISO 3166-1 alpha-2_
+ - Regions _(Array"String") UN M.49 code_
 ```json
   "geographicScope": "",
   "countries": [
@@ -77,7 +64,7 @@ Geographic
     ""
   ],
 ```
-Cross-cutting Markers
+### Cross-cutting Markers
 ```json
   "crossCuttingIssues": {
     "gender": "",
@@ -86,6 +73,7 @@ Cross-cutting Markers
     "climateChange": ""
   },
 ```
+### Patent or PVP 
 ```json
   "patentOrPVPInformation": {
     "applicants": "",
@@ -111,6 +99,8 @@ Cross-cutting Markers
     "publicCommunication": ""
   },
 ```
+
+### Participants & Trainees 
 ```json
   "participantsTraineesInformation": {
     "eventActivityName": "",
