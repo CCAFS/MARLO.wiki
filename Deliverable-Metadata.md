@@ -22,7 +22,7 @@
  "isOpenAccess": true,
  "rights": "",
 ```
-Property| Format | Control List
+Name | Format | Control List
 --- | ---  | ---
 Title | String | No
 Description | String | No
@@ -44,7 +44,7 @@ Licence | String | *Pending*
   "publisher": "",
   "isISI": true,
 ```
-Property| Format | Control List
+Name | Format | Control List
 --- | ---  | ---
 Volume| String | No
 Issue| String | No
@@ -61,7 +61,7 @@ ISI| Boolean| No
     ""
   ],
 ```
-Property| Format | Control List
+Name | Format | Control List
 --- | ---  | ---
 Geographic Scope | Number | *Pending*
 Countries | String | ISO 3166-1 alpha-2 *Pending*
@@ -76,11 +76,10 @@ Regions | String | UN M.49 code *Pending*
     "climateChange": ""
   },
 ```
-Property| Format | Control List
+Name | Format | Control List
 --- | ---  | ---
-Geographic Scope | Number | IATI Standard
-Countries | String | ISO 3166-1 alpha-2 
-Regions | String | UN M.49 code
+Cross-Cutting Issues | Number | CGIAR Cross-Cutting Markers
+
 
 ### Patent or PVP 
 ```json
