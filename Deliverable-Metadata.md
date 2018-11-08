@@ -44,11 +44,14 @@ Licence | String | *Pending*
   "publisher": "",
   "isISI": true,
 ```
+Property| Format | Control List
+--- | ---  | ---
+Volume| String | No
+Issue| String | No
+Pages| String | No
+ISI| Boolean| No
 
-### Geographic
- - Scope 
- - Countries _(Array"String") ISO 3166-1 alpha-2_
- - Regions _(Array"String") UN M.49 code_
+### Geographic Scope
 ```json
   "geographicScope": "",
   "countries": [
@@ -58,6 +61,12 @@ Licence | String | *Pending*
     ""
   ],
 ```
+Property| Format | Control List
+--- | ---  | ---
+Geographic Scope | Number | *Pending*
+Countries | String | ISO 3166-1 alpha-2 *Pending*
+Regions | String | UN M.49 code *Pending*
+
 ### CGIAR Cross-cutting Markers
 ```json
   "crossCuttingIssues": {
@@ -67,6 +76,12 @@ Licence | String | *Pending*
     "climateChange": ""
   },
 ```
+Property| Format | Control List
+--- | ---  | ---
+Geographic Scope | Number | IATI Standard
+Countries | String | ISO 3166-1 alpha-2 
+Regions | String | UN M.49 code
+
 ### Patent or PVP 
 ```json
   "patentOrPVPInformation": {
