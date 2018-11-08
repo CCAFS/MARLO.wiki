@@ -1,4 +1,4 @@
-### Deliverable general information
+## Deliverable general information
 ```json
  "title": "",
  "description": "",
@@ -36,7 +36,7 @@ Authors | Array"Author" | No
 Is OpenAccess | Boolean | No
 Licence | String | *Pending*
 
-### Publication Metadata
+## Publication Metadata
 ```json
   "volume": "",
   "issue": "",
@@ -51,7 +51,7 @@ Issue| String | No
 Pages| String | No
 ISI| Boolean| No
 
-### Geographic Scope
+## Geographic Scope
 ```json
   "geographicScope": "",
   "countries": [
@@ -67,7 +67,7 @@ Geographic Scope | Number | *Pending*
 Countries | String | ISO 3166-1 alpha-2 *Pending*
 Regions | String | UN M.49 code *Pending*
 
-### CGIAR Cross-cutting Markers
+## CGIAR Cross-cutting Markers
 ```json
   "crossCuttingIssues": {
     "gender": "",
@@ -81,7 +81,7 @@ Name | Format | Control List
 Cross-Cutting Issues | Number | CGIAR Cross-Cutting Markers
 
 
-### Patent or PVP 
+## Patent or PVP 
 ```json
   "patentOrPVPInformation": {
     "applicants": "",
@@ -108,7 +108,7 @@ Cross-Cutting Issues | Number | CGIAR Cross-Cutting Markers
   },
 ```
 
-### Participants & Trainees 
+## Participants & Trainees 
 ```json
   "participantsTraineesInformation": {
     "eventActivityName": "",
