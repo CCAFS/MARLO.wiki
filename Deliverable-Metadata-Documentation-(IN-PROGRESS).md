@@ -4,14 +4,28 @@
  "description": "",
  "citation": "",
  "publicationDate": "",
- "languages": [ 
-   "" 
-  ],
- "keywords": [
-    ""
-  ],
+ "languages": [ "" ],
+ "keywords": [ "" ],
  "handle": "",
  "doi": "",
+ "isOpenAccess": true,
+ "rights": "",
+```
+Property | Name | Format | Control List
+--- | --- | ---  | ---
+`title` | Title | String | No
+`description` | Description | String | No
+`citation` | Citation | String | No
+`publicationDate` | Publication | Date Date | No
+`languages` | Languages | Array"String" | ISO 639-1 Code
+`keywords` | Keywords | Array"String" | No
+`handle` | Handle http://hdl.net/ | String | No
+`doi` | DOI https://www.doi.org/ | String | No
+`isOpenAccess` | Is OpenAccess | Boolean | No
+`rights` | Licence | String | *Pending*
+
+## Authors
+```json
  "authors": [
     {
       "lastName": "",
@@ -19,22 +33,13 @@
       "orcidId": ""
     }
   ],
- "isOpenAccess": true,
- "rights": "",
 ```
-Name | Format | Control List
---- | ---  | ---
-Title | String | No
-Description | String | No
-Citation | String | No
-Publication | Date Date | No
-Language | Array"String" | ISO 639-1 Code
-Keywords | Array"String" | No
-Handle http://hdl.net/ | String | No
-DOI https://www.doi.org/ | String | No
-Authors | Array"Author" | No
-Is OpenAccess | Boolean | No
-Licence | String | *Pending*
+Property | Name | Format | Control List
+--- | --- | ---  | ---
+`authors` | Authors | Array"Author" | No
+`author.lastName` | Last Name | String | No
+`author.firstName` | First Name | String | No
+`author.orcidId` | ORCID https://orcid.org/ | String | No
 
 ## Publication Metadata
 ```json
@@ -44,28 +49,24 @@ Licence | String | *Pending*
   "publisher": "",
   "isISI": true,
 ```
-Name | Format | Control List
---- | ---  | ---
-Volume| String | No
-Issue| String | No
-Pages| String | No
-ISI| Boolean| No
+Property | Name | Format | Control List
+--- | --- | ---  | ---
+`volume` | Volume| String | No
+`issue` | Issue| String | No
+`pages` | Pages| String | No
+`publisher` | ISI | Boolean| No
 
 ## Geographic Scope
 ```json
   "geographicScope": "",
-  "countries": [
-    ""
-  ],
-  "regions": [
-    ""
-  ],
+  "countries": [ "" ],
+  "regions": [ "" ],
 ```
-Name | Format | Control List
---- | ---  | ---
-Geographic Scope | Number | *Pending*
-Countries | Array"String" | ISO 3166-1 alpha-2
-Regions | Array"String" | UN M.49 code *Pending*
+Property | Name | Format | Control List
+--- | --- | ---  | ---
+`geographicScope` | Geographic Scope | Number | *Pending*
+`countries` | Countries | Array"String" | ISO 3166-1 alpha-2
+`regions` | Regions | Array"String" | UN M.49 code *Pending*
 
 ## CGIAR Cross-cutting Markers
 ```json
@@ -76,9 +77,12 @@ Regions | Array"String" | UN M.49 code *Pending*
     "climateChange": ""
   },
 ```
-Name | Format | Control List
---- | ---  | ---
-Cross-Cutting Issues | Number | CGIAR Cross-Cutting Markers
+Property | Name | Format | Control List
+--- | --- | ---  | ---
+`gender` | Gender | Number | CGIAR Cross-Cutting Markers
+`youth` | Youth | Number | CGIAR Cross-Cutting Markers
+`capDev` | Capacity Development | Number | CGIAR Cross-Cutting Markers
+`climateChange` | Climate Change | Number | CGIAR Cross-Cutting Markers
 
 
 ## Patent or PVP 
