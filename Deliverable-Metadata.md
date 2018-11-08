@@ -112,11 +112,9 @@ Property | Name | Format | Control List
 `applicants`| Applicant(s) / owner(s) (Center or partner) | String | No
 `type` | Type | String | [ "Patent", "PVP" ]
 `title` | Title | String | No
-
 `patentInfo.patentTypeFilling` | Type of filling | Number | *Pending*
 `patentInfo.patentStatus` | Patent Status | Number | *Pending*
 `patentInfo.patentType` | Patent Type| String | [ "Application", "Registration" ]
-
 `pvpInfo.varietyName` | Variety name | String | No
 `pvpInfo.status` | Status | Number | IATI Status *Pending*
 `pvpInfo.country` | Country | Number | ISO 3166-1 alpha-2
