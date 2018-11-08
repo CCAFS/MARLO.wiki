@@ -67,7 +67,7 @@ Property | Name | Format | Control List
 --- | --- | ---  | ---
 `geographicScope` | Geographic Scope | Number | [MARLO 2.2.1 Geographic scope](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=2087296641)
 `countries` | Countries | Array"String" | ISO 3166-1 alpha-2
-`regions` | Regions | Array"String" | [MARLO 2.2.2 SMO Regions](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=1914557290) _ UN M.49 code_
+`regions` | Regions | Array"String" | [MARLO 2.2.2 SMO Regions](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=1914557290)
 
 ## CGIAR Cross-cutting Markers
 ```json
@@ -80,10 +80,10 @@ Property | Name | Format | Control List
 ```
 Property | Name | Format | Control List
 --- | --- | ---  | ---
-`gender` | Gender | Number | [3.1 CGIAR Cross-cutting markers](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=364639098)
-`youth` | Youth | Number | [3.1 CGIAR Cross-cutting markers](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=364639098)
-`capDev` | Capacity Development | Number | [3.1 CGIAR Cross-cutting markers](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=364639098)
-`climateChange` | Climate Change | Number | [3.1 CGIAR Cross-cutting markers](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=364639098)
+`gender` | Gender | Number | [MARLO 3.1 CGIAR Cross-cutting markers](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=364639098)
+`youth` | Youth | Number | [MARLO 3.1 CGIAR Cross-cutting markers](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=364639098)
+`capDev` | Capacity Development | Number | [MARLO 3.1 CGIAR Cross-cutting markers](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=364639098)
+`climateChange` | Climate Change | Number | [MARLO 3.1 CGIAR Cross-cutting markers](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=364639098)
 
 
 ## Intellectual Assets
@@ -119,11 +119,11 @@ Property | Name | Format | Control List
 `applicants`| Applicant(s) / owner(s) (Center or partner) | String | No
 `type` | Type | String | [ "Patent", "PVP" ]
 `title` | Title | String | No
-`patentInfo.patentTypeFilling` | Type of filling | Number | *Pending*
-`patentInfo.patentStatus` | Patent Status | Number | *Pending*
+`patentInfo.patentTypeFilling` | Type of filling | Number | [MARLO 3.10 Patent type of filling](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=1780737045)
+`patentInfo.patentStatus` | Patent Status | Number | [MARLO 3.11 Patent status](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=787817767)
 `patentInfo.patentType` | Patent Type| String | [ "Application", "Registration" ]
 `pvpInfo.varietyName` | Variety name | String | No
-`pvpInfo.status` | Status | Number | IATI Status *Pending*
+`pvpInfo.status` | Status | Number | [MARLO 2.4.1 Statuses](https://docs.google.com/spreadsheets/d/1Cg2LGETlPoKczm68Ond1spdvOPg2dTjJLgIW0PJ4qR0/edit#gid=596173955)
 `pvpInfo.country` | Country | Number | ISO 3166-1 alpha-2
 `pvpInfo.appRegNumber` | Application/registration number | Number | No
 `pvpInfo.breederCrop` | Breeder and crop | String | No
