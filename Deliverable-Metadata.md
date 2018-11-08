@@ -1,15 +1,4 @@
 ### Deliverable general information
- - Title _(String)_
- - Description _(String)_
- - Citation _(String)_
- - Publication Date _(Date)_
- - Language ISO 639-1 Code _(Array"String")_
- - Keywords _(Array"String")_
- - Handle http://hdl.net/ _(String)_
- - DOI https://www.doi.org/ _(String)_
- - Authors _(Array"Author")_
- - Is OpenAccess _(Boolean)_
- - Licence _(String)_
 ```json
  "title": "",
  "description": "",
@@ -33,6 +22,19 @@
  "isOpenAccess": true,
  "rights": "",
 ```
+Property| Format | Control List
+--- | ---  | ---
+Title | String | No
+Description | String | No
+Citation | String | No
+Publication | Date Date | No
+Language | Array"String" | ISO 639-1 Code
+Keywords | Array"String" | No
+Handle http://hdl.net/ | String | No
+DOI https://www.doi.org/ | String | No
+Authors | Array"Author" | No
+Is OpenAccess | Boolean | No
+Licence | String | *Pending*
 
 ### Publication Metadata
 ```json
