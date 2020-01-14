@@ -19,6 +19,9 @@
 9. **[Configuration of tomcat for Pentaho](#configuration-of-tomcat-for-pentaho)**
 10. **[Run configuration](#run-configuration)**
 
+DB Engine
+- **MySQL 8 Installation(#mysql8-installation)**
+
 ***
 
 
@@ -442,3 +445,77 @@ Add Goals: **tomcat7:run**
   <img src="https://s4.postimg.cc/uwlzje38d/image.png" width="400" />
 </p>
 Then run the project and you have set up the tools for developing MARLO.
+
+# mysql8 Installation
+* Uninstall your current MySQL client. If exist
+* Download MySQL Installer community client: https://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-web-community-8.0.17.0.msi
+* Install and start MySQL Installer community client, select a custom setup type
+
+
+* Select only the MySQL server 8 product
+
+* We suggest you install the new MYSQL server in the following folder “D:/MYSQL” as it will facilitate the configuration of the system environment variables.
+
+* Execute the installation
+
+* Now, the installer will need to set up the installed database server. Select Standalone MySQL Server.
+
+* Keep the default network configuration as per the screenshot below. Please keep in mind to have uninstalled the old MySQL server in order to avoid conflicts in the installation.
+
+* Select legacy authentication method
+
+* Assign the password for the root account.
+
+* Check the tick button to Start the MySQL Server at System Startup box
+
+* Then, proceed to execute the setup in your system
+
+* Finish the installation and close the MySQL installer.
+
+* Open the environment variables into the system properties, you will find them using the search tool inside as per the image below.
+
+* Enter in Environment variables
+
+* Create a new system variable
+
+* Fill the system variables out with: 
+
+    Variable name: MYSQL_HOME
+    Variable Value: D:\MYSQL
+
+* Search the path system variable and push in edit.
+
+* Push in new and add the line %MYSQL_HOME%\bin. It depends of the directory installation, check the path of the bin folder.
+
+* To test if the environment variable was set up successfully, you can run the command  _mysql --version_  into the Command prompt, if the Command prompt doesn’t recognize the command, please restart your system.
+
+* Go to the MySQL folder (C:\ProgramData\MySQL\MySQL Server 8.0) and open the **my.ini** file in your notepad (notepad++ recommended) , and add the line _log_bin_trust_function_creators=1_ at the end of the file
+
+* To enable it this configuration you must restart MySQL service or restart your computer.
+
+* To finish the setup, modify the PROD and LOCAL migration bat files adding a new argument in the mysqldump, if not exist:
+
+_mysqldump --column-statistics=0 --routines=true --single-transaction=TRUE -u %db_user% -p%db_pass% -h %db_hostname% %db_name% --ignore-table=%db_name%.auditlog > %db_name%_backup.sql_
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
