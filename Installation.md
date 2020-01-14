@@ -308,7 +308,7 @@ License Text:
 </p>
 
 # MySQL Configuration 
-MySQL database engine must be installed before the tool accesses the data, in this case MySQL Workbech, create **ccafs_marlo** database; then import the attached **marlo db 08-04-2016.sql** file sql script. 
+MySQL database engine must be installed before the tool accesses the data, in this case MySQL Workbech, create **marlodb** database; then import the attached **marlo db 08-04-2016.sql** file sql script. 
 
 This database is prepared for system operation.
 <p align="center">
@@ -422,6 +422,7 @@ Configure the file with the following database parameters as per the screenshot 
 - **userdatabase**: Mysql user.
 - **databasePass**: Mysql password.
 - **url**: Hostname, port and database name.
+- **driver class name**: Para mySQL8 usar "com.mysql.cj.jdbc.Driver".
 
 <p align="center">
   <img src="https://s27.postimg.cc/5kn1ccjzn/image.png" width="400" />
