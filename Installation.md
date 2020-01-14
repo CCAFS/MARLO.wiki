@@ -20,7 +20,7 @@
 10. **[Run configuration](#run-configuration)**
 
 DB Engine
-- **MySQL 8 Installation(#mysql8-installation)**
+- **[MySQL8 Installation](#mysql8-installation)**
 
 ***
 
@@ -446,7 +446,8 @@ Add Goals: **tomcat7:run**
 </p>
 Then run the project and you have set up the tools for developing MARLO.
 
-# mysql8 Installation
+# Mysql8 Installation
+
 * Uninstall your current MySQL client. If exist
 * Download MySQL Installer community client: https://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-web-community-8.0.17.0.msi
 * Install and start MySQL Installer community client, select a custom setup type
@@ -496,26 +497,4 @@ Then run the project and you have set up the tools for developing MARLO.
 * To finish the setup, modify the PROD and LOCAL migration bat files adding a new argument in the mysqldump, if not exist:
 
 _mysqldump --column-statistics=0 --routines=true --single-transaction=TRUE -u %db_user% -p%db_pass% -h %db_hostname% %db_name% --ignore-table=%db_name%.auditlog > %db_name%_backup.sql_
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
