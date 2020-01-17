@@ -63,7 +63,7 @@ This makes it easier to access the program from your desktop, open the STS file,
 
 Once you have configured STS, proceed to configure Maven, the tool used for versioning of libraries and application packaging. Install it using the following steps:
 
-- Download the installation file from the official website, https://archive.apache.org/dist/maven/maven-3/ and choose the version 3.3.3 (apache-maven-3.3.3-bin.zip).
+- Download the installation file from the official website, https://archive.apache.org/dist/maven/maven-3/3.3.3/binaries/ and choose the version 3.3.3 (apache-maven-3.3.3-bin.zip).
 
 <p align="center">
   <img src="https://s3.postimg.cc/ghdscvzk3/image.png" width="800" />
