@@ -370,7 +370,7 @@ Select the path **File->Import -> Maven -> Existing Maven Projects**.
   <img src="https://s4.postimg.cc/q0jgsfq5p/image.png" width="400" />
 </p>
 
-Then click on **browse** (Root Directory), select **Workspace**, search for the **MARLO folder** where the project was downloaded and **select all dependencies** and click **Finish**.
+Then click on **browse** (Root Directory), select **Workspace**, search for the **MARLO folder** where the project was downloaded and **select all dependencies** and click **Finish**. (The screenshot may be out of date, make sure to always select all dependencies)
 
 <p align="center">
   <img src="https://s4.postimg.cc/r04mfyx5p/image.png" width="400" />
