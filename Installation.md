@@ -38,7 +38,7 @@ To install Eclipse STS, initially check if you have installed a latest version o
 
 http://www.oracle.com/technetwork/es/java/javase/downloads/index.html
 
-Once the JDK is installed, proceed to download the Spring STS tool, entering to the official website https://spring.io/tools/sts where you will be able to download the current version of the  installation package, depending on the choice of your machine architecture (32 or 64 bit). Take in mind that Java and STS tool should have the same architecture(32 or 64 bit)
+Once the JDK is installed, proceed to download the Spring STS tool, entering to the official website https://spring.io/tools where you will be able to download the current version of the  installation package, depending on the choice of your machine architecture (32 or 64 bit). Take in mind that Java and STS tool should have the same architecture(32 or 64 bit)
 
 
 <p align="center">
