@@ -21,7 +21,7 @@
 
 DB Engine
 - **[MySQL8 Installation](#mysql8-installation)**
-
+- **[SQL editor](#SQL-Editor)**
 ***
 
 
@@ -498,3 +498,9 @@ Then run the project and you have set up the tools for developing MARLO.
 
 _mysqldump --column-statistics=0 --routines=true --single-transaction=TRUE -u %db_user% -p%db_pass% -h %db_hostname% %db_name% --ignore-table=%db_name%.auditlog > %db_name%_backup.sql_
 
+# SQL Editor
+It is recommended to use the BDeaver application. You can download it from the official website [DBeaver](https://dbeaver.io/).
+
+To avoid constant loss of connection to the database, when configuring the connection define a keep-alive value of 30.
+
+![image](https://user-images.githubusercontent.com/9383649/185638572-03892911-effa-47cd-9139-87230f786178.png)
