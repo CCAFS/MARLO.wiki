@@ -49,16 +49,25 @@ Finally, there are also the states of the comment icons so that users know if th
 ![image](https://user-images.githubusercontent.com/17478511/191535519-9097823a-9239-4eb7-ae0b-ca57ca42dbba.png)
 
 
+
 ### **b. Location** 
 This functionality is located in the “aiccra-QA” branch and is still being developed there.
+
+
 
 ### **c. Files**
 The files that contain the functionality are the following: 
 
 • Main FTL: projectContributionCrp.ftl. Path: D:\MARLO\MARLO\marlo-web\src\main\webapp\WEB-INF\crp\views\projects\projectContributionCrp.ftl 
+
 • JS: projectContributionCrp.js. Path: D:\MARLO\MARLO\marlo-web\src\main\webapp\crp\js\projects\projectContributionCrp.js 
+
 • CSS: global.css. Path: D:\MARLO\MARLO\marlo-web\src\main\webapp\global\css\global.css 
+
 • FTL that contains the macros: forms.ftl. Path: D:\MARLO\MARLO\marlo-web\src\main\webapp\WEB-INF\global\macros\forms.ftl
+
+
+
 
 ### **d. Macros** 
 Feedback macros are found in the file “”forms.ftl”. The only 2 macros that are being used for this functionality are: 
