@@ -1,8 +1,8 @@
-## Front-end documentarion (Valentina viveros)
+## General information
 
-### **a. What is the Feedback functionality and how does it work?**
+### **How does it work?**
 
-The Feedback functionality consists of allowing certain users to provide feedback on the information entered by other users in MARLO-AICCRA so that they can make the necessary corrections. To allow this, you must first be activated as an administrator user so that feedback can be made, so we must go to the upper right corner where it says "System Admin" and click.
+To activate the feedback functionality in MARLO-AICCRA, you must be an administrator user and go to the upper right corner in "System Admin" section.
 
 From there, a menu appears on the left where we must click on “PTF Parameters”.
 
@@ -24,7 +24,10 @@ Once activated in the database, they will be reflected in the interface.
 ![image](https://user-images.githubusercontent.com/17478511/191535761-86fb5e8a-62d8-4a81-8bcc-c07ef18afaa0.png)
 
 
-Now, there are 3 types of users who can use this functionality, these are divided into: 
+
+## Front-end functionality
+
+There are 3 types of users who can use this functionality, these are divided into: 
 
 • Users who can comment: They are those who can leave comments in the fields that they think need feedback. This user can add as many comments as they want in a field.
 
@@ -51,13 +54,7 @@ Finally, there are also the states of the comment icons so that users know if th
 ![image](https://user-images.githubusercontent.com/17478511/191535519-9097823a-9239-4eb7-ae0b-ca57ca42dbba.png)
 
 
-
-### **b. Location** 
-This functionality is located in the “aiccra-QA” branch and is still being developed there.
-
-
-
-### **c. Files**
+### **Files**
 The files that contain the functionality are the following: 
 
 • Main FTL: projectContributionCrp.ftl. Path: D:\MARLO\MARLO\marlo-web\src\main\webapp\WEB-INF\crp\views\projects\projectContributionCrp.ftl 
@@ -71,7 +68,7 @@ The files that contain the functionality are the following:
 
 
 
-### **d. Macros** 
+### **Macros** 
 Feedback macros are found in the file “”forms.ftl”. The only 2 macros that are being used for this functionality are: 
 
 • qaPopUpMultiple: This macro creates the pop-up and inside calls a list of the comments that should be displayed, for this the other macro “qaCommentReplyBlock” is called.
@@ -84,7 +81,9 @@ Feedback macros are found in the file “”forms.ftl”. The only 2 macros that
 ![image](https://user-images.githubusercontent.com/17478511/191535209-414fad22-f70a-4890-9c05-a3d09ee2c7f9.png)
 
 
-and. Functions In the JS file “projectContributionCrp.js” are the functions that make the Feedback come to life. Their functions are shown and explained below. 
+### Functions
+
+In the JS file “projectContributionCrp.js” are the functions that make the Feedback come to life. Their functions are shown and explained below. 
 
 • getQAComments(): AJAX is used to query existing comments asynchronously.
 
@@ -256,5 +255,5 @@ Variables in BaseAction.java Class:
 - saveCommentStatus
 
 
-# Feedback Enum Files
+### Feedback Enum Files
 - **Feedback Status Enum / _FeedbackStatusEnum.java_**: contains the information of the feedback status table
