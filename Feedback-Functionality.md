@@ -39,6 +39,7 @@ Once a state is selected and answered, it would look like this.
 
 
 • Users who can comment and reply: These are the users who can make comments and reply to them. Its interface looks like this.
+
 ![image](https://user-images.githubusercontent.com/17478511/191535571-f7a9d0b3-c27c-4573-b69d-d42691b965f9.png)
 
 
