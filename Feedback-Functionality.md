@@ -25,6 +25,7 @@ Once activated in the database, they will be reflected in the interface.
 Now, there are 3 types of users who can use this functionality, these are divided into: 
 
 • Users who can comment: They are those who can leave comments in the fields that they think need feedback. This user can add as many comments as they want in a field.
+
 ![image](https://user-images.githubusercontent.com/17478511/191535688-71060d31-a501-43b8-9785-1573e76b5eca.png)
 
 
