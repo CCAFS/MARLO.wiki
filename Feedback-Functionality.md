@@ -1,3 +1,5 @@
+## Front-end documentarion (Valentina viveros)
+
 ### **a. What is the Feedback functionality and how does it work?**
 
 The Feedback functionality consists of allowing certain users to provide feedback on the information entered by other users in MARLO-AICCRA so that they can make the necessary corrections. To allow this, you must first be activated as an administrator user so that feedback can be made, so we must go to the upper right corner where it says "System Admin" and click.
@@ -176,18 +178,56 @@ Comments come with this structure.
 ### Related tables:
 
 - feedback_qa_commentable_fields
+
+![image](https://user-images.githubusercontent.com/17478511/191544591-d1b77af0-0c93-4e62-a650-6a074b3e0584.png)
+
 - feedback_qa_comments
+
+![image](https://user-images.githubusercontent.com/17478511/191544672-1c5c248a-1ff9-420e-84ac-45ce3ab5fe79.png)
+
 - feedback_qa_replies
+
+![image](https://user-images.githubusercontent.com/17478511/191544739-45506d7f-e7fc-45ee-9899-aa690e2ce0fd.png)
+
 - feedback_statuses
+
+![image](https://user-images.githubusercontent.com/17478511/191544804-fff1414f-cc96-40e4-87cc-6a0c207640b0.png)
+
 - feedback_permissions
+
+![image](https://user-images.githubusercontent.com/17478511/191544862-1f580753-9b02-4bad-8f29-d383a8799c22.png)
+
 - feedback_roles_permissions
+
+![image](https://user-images.githubusercontent.com/17478511/191544914-52cd055d-3935-4c52-ae37-806435e64348.png)
+
+
+
 
 ### General Permissions:
 Variables in BaseAction.java Class:
+   
+- **canLeaveComments()**
 
-- canLeaveComments()
-- canApproveComments(Long projectID)
-- canManageFeedback(Long projectID)
+    Validate if the user has a role that allows leave initial comments  
+
+    @return true if the user can leave draft comments
+
+- **canApproveComments(Long projectID)**
+
+    Validate if the current user can approve feedback draft comments
+
+    @param projectID
+
+    @return yes if the user has a role that allows approve comments
+
+- **canManageFeedback(Long projectID)**
+
+   Validate the user permission to replay or react to a comment 
+
+   @param projectID
+
+   @return true if the current user rol is PL or PC
 
 ### Feedback specificities
 
@@ -195,3 +235,26 @@ Variables in BaseAction.java Class:
 - feedback_clarification_needed_active: *Enable Clarification needed button*
 
 ![image](https://user-images.githubusercontent.com/17478511/191537029-01834791-66eb-4d99-b105-ebb2763fb9af.png)
+
+
+### Services
+
+**get**
+- feedbackComments
+- feedbackComments2
+- getCommentStatus
+
+**delete**
+- deleteComment
+- deleteReply
+- feedbackParent
+- feedbackReplies
+
+**save**
+- saveFeedbackComments
+- saveFeedbackReply
+- saveCommentStatus
+
+
+# Feedback Enum Files
+- **Feedback Status Enum / _FeedbackStatusEnum.java_**: contains the information of the feedback status table
