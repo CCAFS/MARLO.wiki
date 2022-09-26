@@ -91,7 +91,7 @@ After pressing enter you will only have to wait approximately 6 minutes, and the
 
 
 
-See the tomcat log
+## See the tomcat log
 
 Additionally, you can see the tomcat log obtained by the following command:
 sudo tail -F /opt/tomcat-aiccra/logs/catalina.out
