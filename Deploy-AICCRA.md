@@ -84,6 +84,7 @@ To perform AICCRA deployment, you need to run the following command:
 sudo bash home/marlo_admin/AICCRA/scripts/deploy_aiccra.sh
 To run the command, you must type it and press the enter key.
 Note: you may be able to find this command in the history of the last executed commands (so you don't have to type it), to access the history, just press the up key on your keyboard until you find the command.
+
 After pressing enter you will only have to wait approximately 6 minutes, and the AICCRA deployment will have been carried out if there is no previous error in the code or server.
 
  
