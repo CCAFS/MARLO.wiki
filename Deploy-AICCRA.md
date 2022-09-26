@@ -66,6 +66,13 @@ Finally, press the Send Message button (2) to send the message.
 
 ## Deploy AICCRA in server
 
+Click the “Open” button and then a command line window will appear. If this is the first time connecting to the server, a different window asking to trust the server will show up. Hit “Yes”.
+
+![Untitled](https://user-images.githubusercontent.com/17478511/192338003-28537e4a-ba5c-469a-a90c-a40b72b0722e.png)
+
+
+Enter the provided credentials and now you will be on the server.
+
 In Putty when you enter the server (pressing the open button in the previous putty step), the following window will appear where you must enter the password (host pass).
 
 Note: To enter the password you must copy the text from file (in the normal way) and paste it only pressing right click in this screen.
