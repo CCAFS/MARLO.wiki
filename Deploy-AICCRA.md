@@ -39,7 +39,7 @@ You should open putty, you will see the following window
 To create a new connection in putty, you must enter the host (host prod) in the indicated field (1) and press the open button (2) to establish the connection.
 Note: Optionally you can save this connection by clicking on the save button after having:
 -	The field (1) filled with the host information 
--	The saved Sessions field filled with a custom name for your conection.
+-	The saved Sessions field filled with a custom name for your connection.
  
 ![image](https://user-images.githubusercontent.com/17478511/192330287-4cbffaaf-9192-4132-9cd1-635b0872a7b1.png)
 
